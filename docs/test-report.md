@@ -1,14 +1,28 @@
 # D6 · Testverslag en testscript
 
-Status: werkversie, 24 november 2026. Technische controles zijn agentcontroles; er heeft nog geen menselijke gebruikerstest plaatsgevonden. Er zijn geen citaten, tijden of successcores verzonnen.
+Written by: Casper en Gilles
+
+Status: werkversie, 3 december 2026. De technische controles van 24 november zijn agentcontroles. Op 3 december had Gilles een eerste gesprek met een echte gebruiker (ronde 1, hieronder). Er zijn geen citaten, tijden of successcores verzonnen.
 
 ## What was tested, and how
 
 Taak 1: filterformulier → serverquery → CMS-methodes → detail en omgekeerde faserelatie. Taak 2: browser → /api/mentor → Postgres → status bij beide rollen. Daarnaast typecontrole, lint, migraties, seed, broncodecontrole, mobiele opmaak en toegankelijkheid.
 
+Ronde 1 met een echte gebruiker (3 december 2026, laptop, afgenomen door Gilles): iemand die niet meebouwde, bekeek de live site. Hij dacht kritisch na over hoe de site werkt, of hij ze in zijn dagelijks leven zou gebruiken, en wat hij vond van de opmaak en lay-out. Het lukte met wat hulp. Hij voerde de twee taken uit het testscript niet volledig uit; dit was vooral een bevraging. De taken zelf komen aan bod in de hertest (zie Not tested yet).
+
 ## What we saw
 
 Tijdens implementatie gevonden en hersteld: JSX-fout in lokale planner, nullable transactie-ID, behoud verzoek-ID bij netwerkherhaling, aangepaste oude tests die nog fietsherstelinhoud verwachtten. De eerste CI-run had 426 geslaagde tests en drie browserfouten: één mobiele kalenderoverloop en twee te brede testselectors. De kalender krijgt begrensde kolommen en afbreekbare labels; selectors richten zich op de specifieke foutmelding. Een fixture verwacht losse collectie-imports; de configuratie volgt die afspraak. Seedtests ruimen hun testbeheerder na afloop op. Na de Payload-update bleek de oude testopruiming een al vrijgegeven databaseverbinding nogmaals vrij te geven. Die workaround is verwijderd; de starter-fixture gebruikt expliciet zijn eigen transactieconfiguratie. Geen test is uitgezet om deze fouten te verbergen.
+
+### Ronde 1: wat de gebruiker zei
+
+| Bevinding | Wat de gebruiker zei | Voorstel | Verantwoordelijke | Hertest |
+|---|---|---|---|---|
+| B1 Uitleg van de site | Liever een visualisatie of video dan een gesproken intro van een minuut over wat de website doet. | Een korte visuele uitleg in stappen op de startpagina, naast of in plaats van de audio. | Nog te verdelen | Nog niet |
+| B2 Weinig beelden | Meer afbeeldingen. | Eigen of vrij te gebruiken beelden bij methodes en pagina's, met bronvermelding. | Nog te verdelen | Nog niet |
+| B3 Lesuren | TimeEdit inbouwen om te zien welke uren je les hebt. | Je TimeEdit-rooster (.ics) importeren in de weekplanner op /planning; het bestand wordt alleen in de browser gelezen en lokaal bewaard. | Gilles | Nog niet |
+
+Gekozen als eerste verbetering: B3. De weekplanner vraagt nu dat je elke les met de hand invult; een import uit TimeEdit spaart die stap uit.
 
 ## What we changed, and the retest
 
@@ -47,9 +61,9 @@ Vraag een eerstejaarsstudent die niet meebouwde. Gebruik alleen verzonnen gegeve
 
 Noteer per taak: datum, toestel, zonder hulp gelukt/gelukt met hulp/niet gelukt, concrete aarzeling of fout, ernst, voorstel, verantwoordelijke, hertest. Meet tijd alleen als je die echt bijhoudt. Beschrijf na afloop minimaal één echte bevinding en de verandering die eruit volgt. Laat de deelnemer de luisterfunctie alleen testen als die dat wil.
 
-### Nog geen menselijke resultaten
+### Nog uit te voeren na ronde 1
 
-Deelnemer: nog niet geworven. Observaties: nog niet verzameld. Teamreviews en individuele codebijdragen: niet aangetoond door deze bouwsessie. De voorgestelde teamrollen staan in D0 en wachten op bevestiging.
+Hertest na de TimeEdit-import (B3): een gebruiker voert de twee taken uit het testscript hierboven echt uit, op laptop en op telefoon, en importeert een verzonnen .ics-bestand. Noteer per taak wat je ziet volgens het script. B1 en B2 staan nog open. Teamreviews en individuele codebijdragen worden bij de eindindiening aangetoond.
 
 ### Afhankelijkheden
 
