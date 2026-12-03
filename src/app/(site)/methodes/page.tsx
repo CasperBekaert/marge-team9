@@ -88,7 +88,24 @@ export default async function Methods({
       ) : (
         <div className="empty">
           <h2 style={{ fontSize: 30 }}>Geen methode gevonden.</h2>
-          <p>Probeer een ander zoekwoord of wis de filters.</p>
+          <p>
+            {query
+              ? `Geen methode past bij “${query}”. Probeer een korter of ander zoekwoord.`
+              : 'Met deze combinatie van filters vinden we niets.'}
+          </p>
+          <p>
+            {phase && (kind || query) ? (
+              <>
+                <Link href={`/methodes?fase=${phase.slug}`} className="text-link">
+                  Toon alle methodes voor {phase.name.toLowerCase()}
+                </Link>
+                {' · '}
+              </>
+            ) : null}
+            <Link href="/methodes" className="text-link">
+              Wis alle filters
+            </Link>
+          </p>
         </div>
       )}
       <p className="smallprint">
