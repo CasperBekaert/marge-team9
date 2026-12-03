@@ -1,42 +1,42 @@
-# D0 · Teamafspraken
+# D0 · Team agreement
 
-Written by: Gilles, Casper en Anna
+Written by: Gilles, Casper and Anna
 
-Team 9 · teamcode T09-7LPS · bijgewerkt op 3 december 2026. Ons team telt drie leden: Casper, Gilles en Anna. De andere ingeschreven studenten hebben het vak verlaten. Daarom combineert ieder van ons twee van de zes rollen.
+Team 9 · team code T09-7LPS · updated on 3 December 2026. Our team has three members: Casper, Gilles and Anna. The other students who enrolled have left the course, so each of us combines two of the six roles.
 
 ## Members, roles and pairs
 
-| Teamlid | GitHub | Rollen | Werkpaar |
+| Member | GitHub | Roles | Pair |
 |---|---|---|---|
-| Casper Bekaert | CasperBekaert | Releases and repository · Content model and data | Werkt mee met Gilles aan taak 1 (methodes zoeken) |
-| Gilles Lambert | gilles-lambert | Informational task · Research and testing | Werkt met Casper aan taak 1 en voert de gebruikerstests uit |
-| Anna Isachenko | nog te koppelen | Design and accessibility · Transactional task | Werkt met Casper aan taak 2 (mentorgesprek plannen) |
+| Casper Bekaert | CasperBekaert | Releases and repository · Content model and data | Works with Gilles on task 1 (finding a study method) |
+| Gilles Lambert | gilles-lambert | Informational task · Research and testing | Works with Casper on task 1 and runs the user tests |
+| Anna Isachenko | not linked yet | Design and accessibility · Transactional task | Works with Casper on task 2 (planning a mentor meeting) |
 
-Waarom deze verdeling: met drie leden voegen we releases samen met het content model, zoals de cursus voor kleine teams voorstelt. Casper is eigenaar van de repository, het Vercel-project en de Neon-database, en maakt als enige migraties. Gilles leidt de informatieve taak en het testen, omdat de gebruikerstest vooral nagaat of studenten een passende methode vinden. Anna combineert design met de transactionele taak, omdat de afspraakflow het meest afhangt van duidelijke formulieren en feedback. Een rol betekent dat je ervoor zorgt dat iets gebeurt, niet dat je het alleen doet: iedereen schrijft code en documenten.
+Why we split it this way: with three members, we merge releases into the content model, as the course suggests for small teams. Casper owns the repository, the Vercel project and the Neon database, and is the only one who creates migrations. Gilles leads the informational task and the testing, because the user test mainly checks whether students find a study method that suits them. Anna combines design with the transactional task, because the booking flow depends most on clear forms and feedback. A role means you make sure something happens, not that you do it alone: everyone writes code and documents.
 
 ## How we communicate
 
-We overleggen in onze groepschat en reageren binnen één werkdag. Eén keer per week houden we een kort overleg (in persoon of online) over wat af is en wat volgt. Beslissingen over code en scope noteren we met datum in docs/decisions of in het betrokken document.
+We talk in our group chat and answer within one working day. Once a week we have a short meeting (in person or online) about what is done and what comes next. We write down decisions about code and scope, with their date, in docs/decisions or in the document they concern.
 
 ## How we decide
 
-Bij meningsverschil kijken we eerst naar wat de gebruiker nodig heeft en wat de opdracht vraagt. Blijft het verschil, dan beslissen we bij meerderheid; met drie leden is er altijd een meerderheid. Over de repository, hosting en migraties heeft Casper het laatste woord, omdat hij de accounts beheert.
+When we disagree, we first look at what the user needs and what the assignment asks. If we still disagree, the majority decides; with three members there is always a majority. Casper has the final say on the repository, hosting and migrations, because he manages those accounts.
 
 ## When a pull request is done
 
-Eén afgebakende wijziging per branch en pull request. De maker probeert de Vercel-preview op laptop- en telefoonbreedte, wacht tot de checks klaar zijn en leest wat een rode check meldt. Er staan geen geheimen of echte persoonsgegevens in. Een review door een teamgenoot is niet verplicht; vraag er een als je twijfelt. Elk teamlid heeft tegen de finale indiening minstens één eigen gemergede pull request met codewijzigingen. Werken we met twee aan één wijziging, dan zetten we een regel `Co-authored-by: Naam <e-mail>` onderaan de commit.
+One clear change per branch and pull request. The author tries the Vercel preview at laptop and phone width, waits for the checks and reads what a red check says. It contains no secrets and no real personal data. A review by a teammate is not required; ask for one when you are not sure. By the final hand-in, every member has at least one merged pull request of their own that changes code. When two of us work on one change, we add a line `Co-authored-by: Name <email>` at the end of the commit message.
 
 ## The AI note
 
-Elke pull request heeft de kop `## AI note: what I asked AI, and what I checked`. Daaronder staat wat we aan een AI-tool vroegen, wat die voorstelde en hoe we het zelf controleerden. Gebruikten we geen AI, dan staat er `No AI used.` We schrijven nooit dat een mens iets getest of nagekeken heeft als dat niet gebeurd is.
+Every pull request has the heading `## AI note: what I asked AI, and what I checked`. Below it we write what we asked an AI tool, what it suggested and how we checked it ourselves. If we used no AI, it says `No AI used.` We never write that a person tested or reviewed something when that did not happen.
 
 ## When someone stops contributing
 
-Mist iemand een afspraak, dan neemt een teamgenoot dezelfde dag contact op. Na twee werkdagen zonder reactie spreken we samen een kleinere taak en een nieuwe datum af. Blijft de bijdrage uit, dan schrijven we feitelijk op wat er gebeurde en bespreken we het met de docent.
+If someone misses an agreement, a teammate contacts them the same day. After two working days without an answer, we agree together on a smaller task and a new date. If the contribution still does not come, we write down factually what happened and discuss it with our teacher.
 
 ## Agreed by
 
-Ieder teamlid zet zelf zijn of haar naam en de datum van akkoord op een regel hieronder.
+Each member adds their own name and the date they agreed on a line below.
 
 - Gilles Lambert:
 - Casper Bekaert:
