@@ -21,7 +21,19 @@ export default async function Methods({
   const filters: Where[] = []
   if (phase) filters.push({ phases: { in: [phase.id] } })
   if (kind) filters.push({ kind: { equals: kind } })
-  if (query) filters.push({ or: [{ title: { like: query } }, { summary: { like: query } }] })
+  // A search word that names a phase ("plannen", "examens") also finds that phase's methods:
+  // in our user test, searching for the phase's own name found nothing.
+  const queryPhaseIds = query
+    ? phases.filter((x) => x.name.toLowerCase().includes(query.toLowerCase())).map((x) => x.id)
+    : []
+  if (query)
+    filters.push({
+      or: [
+        { title: { like: query } },
+        { summary: { like: query } },
+        ...(queryPhaseIds.length ? [{ phases: { in: queryPhaseIds } }] : []),
+      ],
+    })
   const methods = (
     await payload.find({
       collection: 'studyMethods',

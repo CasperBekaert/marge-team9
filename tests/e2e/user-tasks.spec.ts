@@ -18,6 +18,12 @@ test('method filters work without JavaScript and relationships work in both dire
   await context.close()
 })
 
+test("a search word that names a phase finds that phase's methods", async ({ page }) => {
+  await page.goto('/methodes?q=plannen')
+  await expect(page.getByRole('link', { name: /Maak je weekplanning/ })).toBeVisible()
+  await expect(page.getByText('Geen methode gevonden.')).toHaveCount(0)
+})
+
 test('two separate sessions save, propose, confirm, recover and cancel', async ({
   page,
   request,

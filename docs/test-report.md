@@ -1,57 +1,53 @@
-# D6 · Testverslag en testscript
+# D6 · Testverslag
 
-Status: werkversie, 24 november 2026. Technische controles zijn agentcontroles; er heeft nog geen menselijke gebruikerstest plaatsgevonden. Er zijn geen citaten, tijden of successcores verzonnen.
+Written by: Gilles Lambert (rol research and testing), met hulp van Claude (AI) · Team 9 · T09-7LPS · 3 december 2026
 
 ## What was tested, and how
 
-Taak 1: filterformulier → serverquery → CMS-methodes → detail en omgekeerde faserelatie. Taak 2: browser → /api/mentor → Postgres → status bij beide rollen. Daarnaast typecontrole, lint, migraties, seed, broncodecontrole, mobiele opmaak en toegankelijkheid.
+**Taak 1, zoals voorgelezen:** "Je bent eerstejaarsstudent en je hebt moeite met plannen. Zoek via Studiemethodes een zelf-doenmethode voor planning, open de uitleg en begin het werkblad. Gebruik verzonnen gegevens."
+
+**Deelnemer:** geen mens. Er was niemand buiten het team beschikbaar. Daarom voerde Claude (AI-agent) de taak uit als een eerstejaarsstudent die de site nog nooit had gezien. Gilles gaf de opdracht en las de stappen na. Niemand anders werd bekeken. Dit is dus geen menselijke gebruikerstest (zie "Not tested yet").
+
+**Succes:** zonder hulp een passende zelf-doenmethode vinden, de uitleg zien en een eerste blok in het werkblad zetten.
+
+**Omstandigheden:** live site https://marge-team9.vercel.app (productie op 3 december 2026), laptop met de ingebouwde Chromium-browser van de Claude-desktopapp op desktopbreedte, daarna 390 px breed. Testdatum: 3 december 2026.
+
+**Heuristische evaluatie:** geen ontvangen.
+
+**Daarnaast technisch:** CI-run [45396809191](https://github.com/CasperBekaert/marge-team9/actions/runs/45396809191): 446 tests en 48 browserchecks op 390 en 1100 px geslaagd, inclusief axe, toetsenbord, filters zonder JavaScript en de tweerollenflow van taak 2.
 
 ## What we saw
 
-Tijdens implementatie gevonden en hersteld: JSX-fout in lokale planner, nullable transactie-ID, behoud verzoek-ID bij netwerkherhaling, aangepaste oude tests die nog fietsherstelinhoud verwachtten. De eerste CI-run had 426 geslaagde tests en drie browserfouten: één mobiele kalenderoverloop en twee te brede testselectors. De kalender krijgt begrensde kolommen en afbreekbare labels; selectors richten zich op de specifieke foutmelding. Een fixture verwacht losse collectie-imports; de configuratie volgt die afspraak. Seedtests ruimen hun testbeheerder na afloop op. Na de Payload-update bleek de oude testopruiming een al vrijgegeven databaseverbinding nogmaals vrij te geven. Die workaround is verwijderd; de starter-fixture gebruikt expliciet zijn eigen transactieconfiguratie. Geen test is uitgezet om deze fouten te verbergen.
+| # | Behaviour (what you saw) | Interpretation (what you think it means) | Uncertainty (what you are not sure of) |
+| --- | --- | --- | --- |
+| 1 | De deelnemer typte eerst een zoekwoord in plaats van de filters te gebruiken. "planning" gaf 1 methode. "plannen", exact de naam van de fase, gaf "Geen methode gevonden." Ook "plan" gaf er maar 2, terwijl de fase Plannen 6 methodes heeft. | Het zoekveld zoekt alleen in titel en samenvatting, niet in de fases. Wie het woord van een fase typt, denkt dat er niets is, en mist 5 van de 6 planningsmethodes. | Of echte studenten eerst zoeken of eerst filteren: we zagen één AI-deelnemer, geen mens. |
+| 2 | De knop "Bekijk de uitleg en probeer het" bracht de deelnemer meteen naar het werkblad (`/planning#weekplanner`). De uitleg met de vier lagen staat hoger op de pagina en was niet in beeld. | De knop belooft uitleg, maar slaat die over. Een student begint misschien zonder de volgorde (eerst lessen, dan leven, studie, reserve) te kennen. | Of dat erg is: de tabbladen van het werkblad volgen dezelfde vier lagen. |
+| 3 | Het blok "Bedrijfseconomie" werd zonder hulp toegevoegd en verscheen op maandag. De naam werd midden in het woord afgebroken ("Bedrijfsecono-mie"). | De taak zelf lukt. Het afbreken is een kleine leesbaarheidskwestie in smalle dagkolommen. | Hoe lange vaknamen er op een telefoon uitzien, hebben we niet apart bekeken. |
+| 4 | Boven de uitleg staat "Zo pakt Ziel het aan". De deelnemer wist niet wie Ziel is. | Een naam zonder uitleg kan een nieuwe student verwarren. | Mogelijk is het voor anderen duidelijk uit de context. |
+
+Resultaat taak 1: **gelukt zonder hulp**, maar via een omweg (bevinding 1).
 
 ## What we changed, and the retest
 
-Hertest op commit `e669b3582d4a1999abca3fcac1da74560c3a3c53`: alle 54 testbestanden geslaagd, 446 tests geslaagd en 7 niet-toepasselijke warm-up/example-tests overgeslagen. Alle 48 browserchecks op 390px en 1100px geslaagd, inclusief axe zonder ernstige of kritieke meldingen, toetsenbord, filters zonder JavaScript, tweerollenflow en lokale planner. Migraties, gegenereerde types, AI-note en voorbeeldinhoudcontrole zijn eveneens groen. [CI-bewijs](https://github.com/CasperBekaert/marge-team9/actions/runs/45396809191).
+1. **Zoeken op een fase vond niets: opgelost** in pull request #PR_NUMMER. Een zoekwoord dat in de naam van een fase staat ("plannen", "examens") toont nu ook de methodes van die fase. Een nieuwe browsertest controleert dat `/methodes?q=plannen` "Maak je weekplanning" toont. Gekozen als belangrijkste bevinding omdat ze de kern van taak 1 raakt: een passende methode vinden.
+2. **Knop slaat de uitleg over: niet opgelost.** Laag risico en de tabbladen volgen dezelfde vier lagen. Opgenomen als opvolgpunt in D7.
+3. **Woordafbreking in het weekschema: niet opgelost.** Bewuste keuze: afbreken voorkomt overloop op 390 px (zie de kalenderfix in de vorige ronde).
+4. **"Ziel" zonder uitleg: niet opgelost.** Tekstkeuze voor het team. Opgenomen als opvolgpunt in D7.
+
+**Hertest:** volgt na het mergen en deployen van #PR_NUMMER: dezelfde taak, dezelfde omstandigheden, met datum.
 
 ## The release check
 
-Publieke URL: https://marge-team9.vercel.app. Technische releasecontrole op 24 november 2026:
+Toestel en browser: laptop met de Chromium-browser van de Claude-desktopapp, en een telefoonbreedte van 390 px. Beide taken ook in CI met Playwright op 390 en 1100 px.
 
-- De 3 fases en 13 methodes staan in Postgres; de course-check herkent de echte M:N-relatie.
-- Op productie een eigen voorbeeldgroep gemaakt, beschikbaarheid bewaard, voorstel gedaan en als andere rol bevestigd. Na herladen blijft de bevestiging staan.
-- Het testrecord met `T09-7LPS` wordt door `/api/course-check?include=team&code=T09-7LPS` gevonden: `appointments`, status `ok`, record-id `1`. Dit is uitsluitend een technische test.
-- Beheerlogin werkt. Anonieme REST-toegang tot participants, appointments en mentorGroups geeft 403.
-- OpenStreetMap laadt na klik en toont de kaart en attributie.
-- De Nederlandse ElevenLabs-intro speelt, pauzeert en duurt 54,6 seconden. Focusruis start en stopt op verzoek. Geen autoplay.
-- Op de bijgewerkte preview is de homepage op 390px exact 390px breed; de kalenderoverloop is hersteld.
-- Bij de aanvullende controle op 24 november bleek Web Analytics nog niet actief. Het gratis Hobby-plan is daarna in het Vercel-dashboard ingeschakeld en de actieve lege teller is gecontroleerd. Daarna gaf Vercels analytics-API voor /methodes op 24 november 2026 één bezoeker en één pageview terug. Dit is de technische test, geen bewijs van echt gebruik.
+Toetsenbord en telefoonbreedte: taak 1 op 390 px zonder horizontaal scrollen (pagina exact 390 px breed); de focusrand is zichtbaar op het menu. Taak 2 enkel met toetsenbord en op telefoonbreedte is gecontroleerd door de CI-browserchecks, niet met de hand.
 
-De eindpublicatie volgt via de gecontroleerde PR naar main; de laatste main-run en Vercel-deployment tonen de exacte releasecommit. Deze websitepublicatie is geen opdrachtindiening.
-
-### Aanvullende blokplannercontrole
-
-Het oorspronkelijke Claude-prototype is in Chrome vergeleken: vakken en examendata invullen, daarna kalenderdagen inkleuren. De lijst is vervangen door die werkwijze, met drie zichtbare maanden, studeren/herhalen/rust/wissen, vaste examendagen, vakken wijzigen, één stap ongedaan maken, lijstweergave en CSV. Oude lokale lijstgegevens migreren met behoud van alle records en de oude opslagsleutel.
-
-Lokale controles: lint, types en drie gerichte tests geslaagd (schrikkeljaren/jaargrens; oude planning inclusief meerdere examens; kleuren, wissen en examendagbescherming). In Chrome vak ingevoerd, studie/herhaling/rust gekleurd, toetsenbordactivatie, undo en herladen gecontroleerd. De volledige CI controleert ook de kalenderflow op 390 en 1100 px. Dit zijn technische agentcontroles, geen menselijke gebruikerstest.
+Beslissing: release, met opvolgpunten: een test met een echte eerstejaarsstudent en de hertest na #PR_NUMMER.
 
 ## Not tested yet
 
-### Menselijke test — nog uit te voeren
-
-Vraag een eerstejaarsstudent die niet meebouwde. Gebruik alleen verzonnen gegevens. Leg uit dat de website getest wordt, niet de persoon. Vraag toestemming om korte anonieme observaties te noteren; geen naam of opname nodig.
-
-1. Je hebt moeite met plannen. Zoek via Studiemethodes een zelf-doenmethode voor planning, open de uitleg en begin het werkblad. Vraag de persoon hardop te denken. Niet voordoen.
-2. Je wil een mentorgesprek plannen. Open een eigen voorbeeldgroep, vind een passend halfuur, sla het op, stel een gesprek voor en bekijk als mentor hoe bevestigen werkt. Controleer daarna de bevestiging bij de mentee.
-3. Herhaal een belangrijke stap op een telefoon. Vraag hoe duidelijk het verschil is tussen lokaal bewaard werk en gedeelde afspraken, en tussen voorgesteld en bevestigd.
-
-Noteer per taak: datum, toestel, zonder hulp gelukt/gelukt met hulp/niet gelukt, concrete aarzeling of fout, ernst, voorstel, verantwoordelijke, hertest. Meet tijd alleen als je die echt bijhoudt. Beschrijf na afloop minimaal één echte bevinding en de verandering die eruit volgt. Laat de deelnemer de luisterfunctie alleen testen als die dat wil.
-
-### Nog geen menselijke resultaten
-
-Deelnemer: nog niet geworven. Observaties: nog niet verzameld. Teamreviews en individuele codebijdragen: niet aangetoond door deze bouwsessie. De voorgestelde teamrollen staan in D0 en wachten op bevestiging.
-
-### Afhankelijkheden
-
-Next is bijgewerkt naar 16.4.6, Payload naar 3.94.1, sharp naar 0.35.5 en de Node-minimumversie naar 22.23.5. Happy DOM is overal vastgezet op 21.0.4. De audit na deze updates telt geen hoge of kritieke meldingen. Vijf middelzware meldingen blijven in de esbuild-keten van de migratietool drizzle-kit; npm geeft geen beschikbare upstreamreparatie. De betreffende ontwikkelserver wordt niet openbaar gestart. Houd deze afhankelijkheid bij toekomstige updates in het oog.
-
+- **Een echte persoon.** Alleen een AI-agent deed taak 1. Een student kan anders zoeken, twijfelen of opgeven op plekken die wij niet zagen.
+- **Taak 2 met een mens.** Het verschil tussen "voorgesteld" en "bevestigd", en tussen lokaal bewaard werk en gedeelde afspraken, is alleen technisch getest. Misverstanden over een afspraak blijven mogelijk.
+- **Een schermlezer** (VoiceOver of TalkBack) op een telefoon. Iemand die erop vertrouwt, hoort misschien niet dat een filter iets veranderde.
+- **Echte telefoons en Safari.** Getest in Chromium en met een nagebootste breedte, niet op een iPhone.
+- **Afhankelijkheden:** vijf middelzware npm-meldingen in de esbuild-keten van drizzle-kit, zonder upstreamreparatie. Alleen in de ontwikkeltool; volg op bij updates.
