@@ -1,0 +1,1517 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Marge//Verzonnen voorbeeldrooster//NL
+X-WR-CALNAME:Voorbeeldrooster (verzonnen)
+BEGIN:VEVENT
+UID:marge-voorbeeld-1@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260921T083000
+DTEND;TZID=Europe/Brussels:20260921T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-2@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260921T130000
+DTEND;TZID=Europe/Brussels:20260921T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-3@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260922T100000
+DTEND;TZID=Europe/Brussels:20260922T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-4@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260923T083000
+DTEND;TZID=Europe/Brussels:20260923T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-5@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260923T143000
+DTEND;TZID=Europe/Brussels:20260923T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-6@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260924T130000
+DTEND;TZID=Europe/Brussels:20260924T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-7@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260925T100000
+DTEND;TZID=Europe/Brussels:20260925T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-8@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260928T083000
+DTEND;TZID=Europe/Brussels:20260928T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-9@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260928T130000
+DTEND;TZID=Europe/Brussels:20260928T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-10@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260929T100000
+DTEND;TZID=Europe/Brussels:20260929T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-11@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260930T083000
+DTEND;TZID=Europe/Brussels:20260930T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-12@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20260930T143000
+DTEND;TZID=Europe/Brussels:20260930T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-13@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261001T130000
+DTEND;TZID=Europe/Brussels:20261001T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-14@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261002T100000
+DTEND;TZID=Europe/Brussels:20261002T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-15@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261005T083000
+DTEND;TZID=Europe/Brussels:20261005T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-16@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261005T130000
+DTEND;TZID=Europe/Brussels:20261005T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-17@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261006T100000
+DTEND;TZID=Europe/Brussels:20261006T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-18@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261007T083000
+DTEND;TZID=Europe/Brussels:20261007T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-19@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261007T143000
+DTEND;TZID=Europe/Brussels:20261007T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-20@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261008T130000
+DTEND;TZID=Europe/Brussels:20261008T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-21@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261009T100000
+DTEND;TZID=Europe/Brussels:20261009T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-22@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261012T083000
+DTEND;TZID=Europe/Brussels:20261012T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-23@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261012T130000
+DTEND;TZID=Europe/Brussels:20261012T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-24@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261013T100000
+DTEND;TZID=Europe/Brussels:20261013T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-25@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261014T083000
+DTEND;TZID=Europe/Brussels:20261014T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-26@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261014T143000
+DTEND;TZID=Europe/Brussels:20261014T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-27@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261015T130000
+DTEND;TZID=Europe/Brussels:20261015T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-28@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261016T100000
+DTEND;TZID=Europe/Brussels:20261016T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-29@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261019T083000
+DTEND;TZID=Europe/Brussels:20261019T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-30@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261019T130000
+DTEND;TZID=Europe/Brussels:20261019T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-31@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261020T100000
+DTEND;TZID=Europe/Brussels:20261020T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-32@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261021T083000
+DTEND;TZID=Europe/Brussels:20261021T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-33@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261021T143000
+DTEND;TZID=Europe/Brussels:20261021T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-34@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261022T130000
+DTEND;TZID=Europe/Brussels:20261022T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-35@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261023T100000
+DTEND;TZID=Europe/Brussels:20261023T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-36@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261026T083000
+DTEND;TZID=Europe/Brussels:20261026T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-37@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261026T130000
+DTEND;TZID=Europe/Brussels:20261026T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-38@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261027T100000
+DTEND;TZID=Europe/Brussels:20261027T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-39@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261028T083000
+DTEND;TZID=Europe/Brussels:20261028T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-40@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261028T143000
+DTEND;TZID=Europe/Brussels:20261028T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-41@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261029T130000
+DTEND;TZID=Europe/Brussels:20261029T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-42@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261030T100000
+DTEND;TZID=Europe/Brussels:20261030T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-43@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261102T083000
+DTEND;TZID=Europe/Brussels:20261102T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-44@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261102T130000
+DTEND;TZID=Europe/Brussels:20261102T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-45@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261103T100000
+DTEND;TZID=Europe/Brussels:20261103T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-46@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261104T083000
+DTEND;TZID=Europe/Brussels:20261104T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-47@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261104T143000
+DTEND;TZID=Europe/Brussels:20261104T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-48@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261105T130000
+DTEND;TZID=Europe/Brussels:20261105T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-49@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261106T100000
+DTEND;TZID=Europe/Brussels:20261106T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-50@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261109T083000
+DTEND;TZID=Europe/Brussels:20261109T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-51@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261109T130000
+DTEND;TZID=Europe/Brussels:20261109T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-52@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261110T100000
+DTEND;TZID=Europe/Brussels:20261110T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-53@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261111T083000
+DTEND;TZID=Europe/Brussels:20261111T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-54@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261111T143000
+DTEND;TZID=Europe/Brussels:20261111T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-55@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261112T130000
+DTEND;TZID=Europe/Brussels:20261112T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-56@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261113T100000
+DTEND;TZID=Europe/Brussels:20261113T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-57@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261116T083000
+DTEND;TZID=Europe/Brussels:20261116T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-58@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261116T130000
+DTEND;TZID=Europe/Brussels:20261116T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-59@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261117T100000
+DTEND;TZID=Europe/Brussels:20261117T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-60@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261118T083000
+DTEND;TZID=Europe/Brussels:20261118T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-61@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261118T143000
+DTEND;TZID=Europe/Brussels:20261118T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-62@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261119T130000
+DTEND;TZID=Europe/Brussels:20261119T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-63@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261120T100000
+DTEND;TZID=Europe/Brussels:20261120T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-64@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261123T083000
+DTEND;TZID=Europe/Brussels:20261123T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-65@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261123T130000
+DTEND;TZID=Europe/Brussels:20261123T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-66@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261124T100000
+DTEND;TZID=Europe/Brussels:20261124T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-67@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261125T083000
+DTEND;TZID=Europe/Brussels:20261125T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-68@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261125T143000
+DTEND;TZID=Europe/Brussels:20261125T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-69@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261126T130000
+DTEND;TZID=Europe/Brussels:20261126T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-70@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261127T100000
+DTEND;TZID=Europe/Brussels:20261127T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-71@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261130T083000
+DTEND;TZID=Europe/Brussels:20261130T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-72@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261130T130000
+DTEND;TZID=Europe/Brussels:20261130T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-73@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261201T100000
+DTEND;TZID=Europe/Brussels:20261201T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-74@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261202T083000
+DTEND;TZID=Europe/Brussels:20261202T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-75@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261202T143000
+DTEND;TZID=Europe/Brussels:20261202T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-76@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261203T130000
+DTEND;TZID=Europe/Brussels:20261203T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-77@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261204T100000
+DTEND;TZID=Europe/Brussels:20261204T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-78@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261207T083000
+DTEND;TZID=Europe/Brussels:20261207T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-79@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261207T130000
+DTEND;TZID=Europe/Brussels:20261207T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-80@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261208T100000
+DTEND;TZID=Europe/Brussels:20261208T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-81@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261209T083000
+DTEND;TZID=Europe/Brussels:20261209T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-82@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261209T143000
+DTEND;TZID=Europe/Brussels:20261209T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-83@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261210T130000
+DTEND;TZID=Europe/Brussels:20261210T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-84@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261211T100000
+DTEND;TZID=Europe/Brussels:20261211T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-85@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261214T083000
+DTEND;TZID=Europe/Brussels:20261214T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-86@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261214T130000
+DTEND;TZID=Europe/Brussels:20261214T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-87@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261215T100000
+DTEND;TZID=Europe/Brussels:20261215T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-88@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261216T083000
+DTEND;TZID=Europe/Brussels:20261216T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-89@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261216T143000
+DTEND;TZID=Europe/Brussels:20261216T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-90@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261217T130000
+DTEND;TZID=Europe/Brussels:20261217T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-91@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20261218T100000
+DTEND;TZID=Europe/Brussels:20261218T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-92@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270208T083000
+DTEND;TZID=Europe/Brussels:20270208T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-93@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270208T130000
+DTEND;TZID=Europe/Brussels:20270208T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-94@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270209T100000
+DTEND;TZID=Europe/Brussels:20270209T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-95@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270210T083000
+DTEND;TZID=Europe/Brussels:20270210T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-96@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270210T143000
+DTEND;TZID=Europe/Brussels:20270210T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-97@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270211T130000
+DTEND;TZID=Europe/Brussels:20270211T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-98@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270212T100000
+DTEND;TZID=Europe/Brussels:20270212T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-99@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270215T083000
+DTEND;TZID=Europe/Brussels:20270215T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-100@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270215T130000
+DTEND;TZID=Europe/Brussels:20270215T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-101@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270216T100000
+DTEND;TZID=Europe/Brussels:20270216T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-102@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270217T083000
+DTEND;TZID=Europe/Brussels:20270217T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-103@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270217T143000
+DTEND;TZID=Europe/Brussels:20270217T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-104@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270218T130000
+DTEND;TZID=Europe/Brussels:20270218T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-105@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270219T100000
+DTEND;TZID=Europe/Brussels:20270219T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-106@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270222T083000
+DTEND;TZID=Europe/Brussels:20270222T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-107@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270222T130000
+DTEND;TZID=Europe/Brussels:20270222T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-108@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270223T100000
+DTEND;TZID=Europe/Brussels:20270223T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-109@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270224T083000
+DTEND;TZID=Europe/Brussels:20270224T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-110@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270224T143000
+DTEND;TZID=Europe/Brussels:20270224T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-111@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270225T130000
+DTEND;TZID=Europe/Brussels:20270225T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-112@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270226T100000
+DTEND;TZID=Europe/Brussels:20270226T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-113@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270301T083000
+DTEND;TZID=Europe/Brussels:20270301T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-114@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270301T130000
+DTEND;TZID=Europe/Brussels:20270301T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-115@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270302T100000
+DTEND;TZID=Europe/Brussels:20270302T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-116@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270303T083000
+DTEND;TZID=Europe/Brussels:20270303T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-117@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270303T143000
+DTEND;TZID=Europe/Brussels:20270303T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-118@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270304T130000
+DTEND;TZID=Europe/Brussels:20270304T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-119@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270305T100000
+DTEND;TZID=Europe/Brussels:20270305T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-120@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270308T083000
+DTEND;TZID=Europe/Brussels:20270308T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-121@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270308T130000
+DTEND;TZID=Europe/Brussels:20270308T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-122@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270309T100000
+DTEND;TZID=Europe/Brussels:20270309T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-123@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270310T083000
+DTEND;TZID=Europe/Brussels:20270310T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-124@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270310T143000
+DTEND;TZID=Europe/Brussels:20270310T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-125@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270311T130000
+DTEND;TZID=Europe/Brussels:20270311T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-126@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270312T100000
+DTEND;TZID=Europe/Brussels:20270312T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-127@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270315T083000
+DTEND;TZID=Europe/Brussels:20270315T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-128@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270315T130000
+DTEND;TZID=Europe/Brussels:20270315T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-129@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270316T100000
+DTEND;TZID=Europe/Brussels:20270316T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-130@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270317T083000
+DTEND;TZID=Europe/Brussels:20270317T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-131@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270317T143000
+DTEND;TZID=Europe/Brussels:20270317T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-132@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270318T130000
+DTEND;TZID=Europe/Brussels:20270318T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-133@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270319T100000
+DTEND;TZID=Europe/Brussels:20270319T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-134@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270322T083000
+DTEND;TZID=Europe/Brussels:20270322T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-135@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270322T130000
+DTEND;TZID=Europe/Brussels:20270322T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-136@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270323T100000
+DTEND;TZID=Europe/Brussels:20270323T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-137@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270324T083000
+DTEND;TZID=Europe/Brussels:20270324T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-138@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270324T143000
+DTEND;TZID=Europe/Brussels:20270324T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-139@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270325T130000
+DTEND;TZID=Europe/Brussels:20270325T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-140@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270326T100000
+DTEND;TZID=Europe/Brussels:20270326T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-141@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270329T083000
+DTEND;TZID=Europe/Brussels:20270329T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-142@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270329T130000
+DTEND;TZID=Europe/Brussels:20270329T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-143@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270330T100000
+DTEND;TZID=Europe/Brussels:20270330T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-144@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270331T083000
+DTEND;TZID=Europe/Brussels:20270331T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-145@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270331T143000
+DTEND;TZID=Europe/Brussels:20270331T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-146@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270401T130000
+DTEND;TZID=Europe/Brussels:20270401T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-147@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270402T100000
+DTEND;TZID=Europe/Brussels:20270402T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-148@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270419T083000
+DTEND;TZID=Europe/Brussels:20270419T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-149@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270419T130000
+DTEND;TZID=Europe/Brussels:20270419T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-150@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270420T100000
+DTEND;TZID=Europe/Brussels:20270420T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-151@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270421T083000
+DTEND;TZID=Europe/Brussels:20270421T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-152@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270421T143000
+DTEND;TZID=Europe/Brussels:20270421T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-153@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270422T130000
+DTEND;TZID=Europe/Brussels:20270422T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-154@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270423T100000
+DTEND;TZID=Europe/Brussels:20270423T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-155@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270426T083000
+DTEND;TZID=Europe/Brussels:20270426T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-156@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270426T130000
+DTEND;TZID=Europe/Brussels:20270426T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-157@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270427T100000
+DTEND;TZID=Europe/Brussels:20270427T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-158@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270428T083000
+DTEND;TZID=Europe/Brussels:20270428T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-159@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270428T143000
+DTEND;TZID=Europe/Brussels:20270428T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-160@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270429T130000
+DTEND;TZID=Europe/Brussels:20270429T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-161@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270430T100000
+DTEND;TZID=Europe/Brussels:20270430T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-162@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270503T083000
+DTEND;TZID=Europe/Brussels:20270503T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-163@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270503T130000
+DTEND;TZID=Europe/Brussels:20270503T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-164@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270504T100000
+DTEND;TZID=Europe/Brussels:20270504T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-165@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270505T083000
+DTEND;TZID=Europe/Brussels:20270505T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-166@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270505T143000
+DTEND;TZID=Europe/Brussels:20270505T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-167@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270506T130000
+DTEND;TZID=Europe/Brussels:20270506T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-168@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270507T100000
+DTEND;TZID=Europe/Brussels:20270507T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-169@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270510T083000
+DTEND;TZID=Europe/Brussels:20270510T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-170@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270510T130000
+DTEND;TZID=Europe/Brussels:20270510T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-171@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270511T100000
+DTEND;TZID=Europe/Brussels:20270511T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-172@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270512T083000
+DTEND;TZID=Europe/Brussels:20270512T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-173@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270512T143000
+DTEND;TZID=Europe/Brussels:20270512T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-174@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270513T130000
+DTEND;TZID=Europe/Brussels:20270513T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-175@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270514T100000
+DTEND;TZID=Europe/Brussels:20270514T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-176@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270517T083000
+DTEND;TZID=Europe/Brussels:20270517T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-177@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270517T130000
+DTEND;TZID=Europe/Brussels:20270517T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-178@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270518T100000
+DTEND;TZID=Europe/Brussels:20270518T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-179@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270519T083000
+DTEND;TZID=Europe/Brussels:20270519T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-180@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270519T143000
+DTEND;TZID=Europe/Brussels:20270519T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-181@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270520T130000
+DTEND;TZID=Europe/Brussels:20270520T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-182@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270521T100000
+DTEND;TZID=Europe/Brussels:20270521T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-183@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270524T083000
+DTEND;TZID=Europe/Brussels:20270524T113000
+SUMMARY:Economie I – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-184@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270524T130000
+DTEND;TZID=Europe/Brussels:20270524T150000
+SUMMARY:Wiskunde – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-185@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270525T100000
+DTEND;TZID=Europe/Brussels:20270525T120000
+SUMMARY:Statistiek – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-186@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270526T083000
+DTEND;TZID=Europe/Brussels:20270526T103000
+SUMMARY:Boekhouden – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-187@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270526T143000
+DTEND;TZID=Europe/Brussels:20270526T163000
+SUMMARY:Statistiek – werkcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-188@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270527T130000
+DTEND;TZID=Europe/Brussels:20270527T160000
+SUMMARY:Bedrijfskunde – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+BEGIN:VEVENT
+UID:marge-voorbeeld-189@marge.example
+DTSTAMP:20261203T120000Z
+DTSTART;TZID=Europe/Brussels:20270528T100000
+DTEND;TZID=Europe/Brussels:20270528T120000
+SUMMARY:Recht – hoorcollege (voorbeeld)
+LOCATION:Voorbeeldlokaal (verzonnen)
+END:VEVENT
+END:VCALENDAR

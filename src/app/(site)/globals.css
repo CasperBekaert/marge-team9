@@ -1489,3 +1489,40 @@ input[type='radio'] {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* TimeEdit import in the week planner (/planning) */
+.timetable-import {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 4px;
+  padding: 18px;
+  margin-bottom: 24px;
+  display: grid;
+  gap: 12px;
+}
+.timetable-import h4 {
+  font-size: 18px;
+}
+.timetable-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: end;
+}
+.timetable-form .field {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+.timetable-import .error {
+  margin-top: 0;
+}
+
+/* The explainer video on the home page */
+.video-guide video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}

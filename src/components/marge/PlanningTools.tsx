@@ -1,6 +1,7 @@
 'use client'
 import { playSaved } from './Audio'
 import { useEffect, useState, type FormEvent } from 'react'
+import { TimetableImport } from './TimetableImport'
 // Hydrate saved browser data after the server render; subsequent changes sync back to storage.
 /* eslint-disable react-hooks/set-state-in-effect */
 function useSaved<T>(key: string, initial: T) {
@@ -129,6 +130,26 @@ export function WeekPlanner() {
           }
         />
       </div>
+      <TimetableImport
+        imported={blocks.filter((b) => b.id.startsWith('te-')).length}
+        onClear={() => setBlocks((bs) => bs.filter((b) => !b.id.startsWith('te-')))}
+        onImport={(lessons) => {
+          // Lessons from TimeEdit replace the ones from an earlier import; your own blocks stay.
+          const own = blocks.filter((b) => !b.id.startsWith('te-'))
+          const added: Block[] = []
+          let skipped = 0
+          for (const l of lessons) {
+            const clash = [...own, ...added].some(
+              (b) => b.day === l.day && b.from < l.to && b.to > l.from,
+            )
+            if (clash) skipped++
+            else added.push({ ...l, id: `te-${crypto.randomUUID()}`, kind: 'lessen' })
+          }
+          setBlocks([...own, ...added].sort((a, b) => a.from.localeCompare(b.from)))
+          if (added.length) playSaved()
+          return { added: added.length, skipped }
+        }}
+      />
       <div className="tab-row" aria-label="Soort blok">
         {kinds.map((k, i) => (
           <button key={k} className="tab" aria-pressed={kind === k} onClick={() => setKind(k)}>
