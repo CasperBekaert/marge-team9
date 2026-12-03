@@ -1,33 +1,35 @@
 # D5a · Analytics
 
+Written by: Casper (English version: Gilles)
+
 ## The question
 
-Vinden studenten de methodes en afspraakpagina, en welke apparaten gebruiken zij?
+Do students find the methods and the mentor-meeting page, and which devices do they use?
 
 ## Options considered
 
-Geen analytics: eenvoudig, geen gebruikssignaal. Vercel: past bij hosting. Matomo: extra eigen beheer.
+No analytics: simple, but no signal about use. Vercel: fits our hosting. Matomo: extra maintenance of our own.
 
 ## The decision
 
-Besluit op 24 november 2026: Vercel Web Analytics voor paginabezoeken, zonder betaalde custom events.
+Decided on 24 November 2026: Vercel Web Analytics for page views, without paid custom events.
 
-Vraag: vinden studenten de methodes en de afspraakpagina, en op welke apparaten bekijken ze die? Geen analytics geeft de meeste eenvoud maar geen gebruikssignaal. Vercel sluit aan bij de hosting en werkt zonder trackingcookies. Een zelfgehoste Matomo vraagt extra beheer buiten de scope.
+The question: do students find the methods and the mentor-meeting page, and on which devices do they look at them? No analytics is the simplest but gives no signal about use. Vercel fits our hosting and works without tracking cookies. A self-hosted Matomo needs extra maintenance outside our scope.
 
-`NEXT_PUBLIC_ANALYTICS=vercel` staat in .env.production. `SiteAnalytics` verwijdert queryparameters en fragments vóór verzending, zodat zoektermen niet meegaan. Tokens staan nooit in URL’s. Afspraken tellen we desgewenst in onze eigen CMS; geen namen, koppelcodes of persoonlijke toegangscodes naar analytics. Een bezoek aan /afspraak bewijst geen afgeronde transactie.
+`NEXT_PUBLIC_ANALYTICS=vercel` is set in .env.production. `SiteAnalytics` removes query parameters and fragments before sending, so that search terms are not sent. Tokens are never in URLs. If needed, we count appointments in our own CMS; no names, joining codes or personal access codes go to analytics. A visit to /afspraak does not prove a completed transaction.
 
 ## Why
 
-Paginabezoeken zijn voldoende voor de huidige leervraag en vereisen geen eigen analyticsserver.
+Page views are enough for our current question and need no analytics server of our own.
 
 ## Consequences
 
-Hobby heeft volgens de geraadpleegde documentatie 50.000 events per maand gedeeld over projecten, één maand bewaartermijn en geen custom events. We upgraden niet automatisch. Bij het bereiken van de limiet of wijziging van het doel heroverwegen we de keuze. De privacytekst vermeldt de externe verwerking.
+According to the documentation we read, Hobby has 50,000 events per month shared across projects, one month of retention and no custom events. We do not upgrade automatically. When we reach the limit or our goal changes, we reconsider this choice. The privacy text mentions the external processing.
 
 ## Facts read on
 
-Bronnen, gelezen 24 november 2026: [Vercel Analytics limits](https://vercel.com/docs/analytics/limits-and-pricing), [Privacy](https://vercel.com/docs/analytics/privacy-policy), [beforeSend](https://vercel.com/docs/analytics/redacting-sensitive-data).
+Sources, read on 24 November 2026: [Vercel Analytics limits](https://vercel.com/docs/analytics/limits-and-pricing), [Privacy](https://vercel.com/docs/analytics/privacy-policy), [beforeSend](https://vercel.com/docs/analytics/redacting-sensitive-data).
 
 ## Review when
 
-Bij gewijzigde plannen, bereiken van limieten of behoefte aan conversiemeting. Dashboardcontrole wordt in D6 vastgelegd; nog geen echte gebruikersconclusies.
+When our plans change, when we reach the limits, or when we need to measure conversions. The dashboard check is recorded in D6; no conclusions about real users yet.
