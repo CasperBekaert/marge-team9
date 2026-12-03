@@ -1,7 +1,5 @@
-# Audio on request
+# Audio op verzoek
 
-Written by: Casper (English version: Gilles)
+Toegevoegd op 24 november 2026 op verzoek van Casper. De 55 seconden durende intro is met Jessica en Eleven v4 gemaakt in zijn bestaande gratis ElevenLabs-account (823 credits). Vlaamse bibliotheekstemmen vereisten een upgrade; die is niet genomen. Dit is een niet-commercieel studieproject. De speler vermeldt ElevenLabs, heeft native bediening, laadt de MP3 pas bij gebruik en biedt de volledige tekst. Audio-assets staan lokaal in public/audio; de site stuurt geen gebruikersgegevens naar ElevenLabs.
 
-Added on 24 November 2026 at Casper's request. The 55-second introduction was made with the voice Jessica and Eleven v4 in his existing free ElevenLabs account (823 credits). Flemish library voices needed an upgrade; we did not take it. This is a non-commercial student project. The player credits ElevenLabs, has native controls, only loads the MP3 when it is used, and offers the full text. The audio files are stored locally in public/audio; the site sends no user data to ElevenLabs.
-
-Also: an optional soft noise on /planning (Web Audio, generated locally) and a save sound that is off by default. Sound is never needed to understand a status. The noise stops when you leave the page. No music or sound starts by itself.
+Daarnaast: optionele zachte ruis op /planning (Web Audio, lokaal gegenereerd) en een standaard uitgeschakeld bewaarsignaal. Geluid is nooit nodig om de status te begrijpen. De ruis stopt bij verlaten van de pagina. Geen muziek of geluid start vanzelf.
