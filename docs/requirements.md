@@ -1,24 +1,22 @@
-# D2 · Requirements
+# D2 · Toetsbare eisen
 
-Written by: Casper (English version: Gilles)
-
-Status: 24 November 2026. The technical checks pass; the human parts are still open. Final results and evidence are in D6. Not handed in yet.
+Stand: 24 november 2026, technische controles geslaagd; menselijke onderdelen blijven open. Eindresultaten en bewijs staan in D6. Niet ingediend.
 
 | Id | Requirement | Serves | Check | Result |
 |---|---|---|---|---|
-| R1 | Find a suitable method | Study or mentor task | /methodes filters through GET on phase, type and search term; the URL keeps the choice, also without JavaScript | Built; server and browser test |
-| R2 | Understand the connections | Study or mentor task | A method's page links to its phases; a phase links back to its methods | Built; many-to-many in the CMS |
-| R3 | Plan together | Study or mentor task | Two roles save overlapping half-hours; a proposal is visible to both; only the other role can confirm | Built; end-to-end test |
-| R4 | Reliable transaction | Study or mentor task | An unavailable or past moment is refused; a repeated request ID creates no duplicate; group boundaries are enforced | API checks and Postgres lock |
-| R5 | Come back later | Study or mentor task | A personal code on another device restores the same appointments | Database persistence; recovery path |
-| R6 | Make your own overview | Study or mentor task | Add or change a week block, refuse overlap, tick off a deadline, save a chapter; CSV and print | Local storage and controls |
-| R7 | Accessible reading | Study or mentor task | 9 content templates reachable, 390px wide, keyboard, labels, focus, reading contrast | Browser check |
-| R8 | Manageable content | Study or mentor task | 5 own collections; methods and phases can be edited in /admin; the seed does not overwrite edits | Migration and seed tests |
-| R9 | External integration | Study or mentor task | The map only loads after a click, correct location and attribution, text fallback | OpenStreetMap |
-| R10 | Modest analytics | Study or mentor task | Page views only, query and hash removed, privacy text | Vercel setting and component |
-| R11 | Sound only on request | Study or mentor task | The listening explanation does not start by itself; text stays readable; sound can be switched off | Added to the scope on request |
-| R12 | Publication | Study or mentor task | Public code on GitHub, production on Vercel, footer link, course check with a test record | Release check |
-| R13 | Human teamwork | Study or mentor task | Every member has a merged code pull request; confirmed team agreement | Still to be done by the team |
-| R14 | Human user test | Study or mentor task | A real participant does both tasks; observations and changes are written down | Script ready; test still to be done |
+| R1 | Passende methode vinden | Studie- of mentortaak | /methodes filtert via GET op fase, soort en zoekterm; URL behoudt keuze, ook zonder JavaScript | Gebouwd; server- en browsertest |
+| R2 | Verbanden begrijpen | Studie- of mentortaak | Methodedetail linkt naar fases; fase linkt terug naar methodes | Gebouwd; M:N in CMS |
+| R3 | Samen plannen | Studie- of mentortaak | Twee rollen bewaren overlappende halfuren; voorstel zichtbaar bij beide; uitsluitend andere rol bevestigt | Gebouwd; ketentest |
+| R4 | Betrouwbare transactie | Studie- of mentortaak | Onbeschikbaar/verleden moment geweigerd; herhaald verzoek-ID maakt geen duplicaat; eigen groepsgrenzen afgedwongen | API-controles en Postgres-slot |
+| R5 | Later terugkomen | Studie- of mentortaak | Persoonlijke code op ander toestel herstelt dezelfde afspraken | Databasepersistentie; herstelpad |
+| R6 | Zelf overzicht maken | Studie- of mentortaak | Weekblok toevoegen/wijzigen, overlap weigeren, deadline afvinken, hoofdstuk bewaren; CSV/print | Lokale opslag en bediening |
+| R7 | Toegankelijk lezen | Studie- of mentortaak | 9 inhoudelijke templates bereikbaar, 390px, toetsenbord, labels, focus, leescontrast | Browsercontrole |
+| R8 | Beheerbare inhoud | Studie- of mentortaak | 5 eigen collecties, methodes en fases wijzigbaar in /admin; seed overschrijft geen edits | Migratie- en seedtests |
+| R9 | Externe integratie | Studie- of mentortaak | Kaart pas na klik, correcte locatie en attributie, tekstfallback | OpenStreetMap |
+| R10 | Bescheiden analytics | Studie- of mentortaak | Alleen paginabezoeken, query en hash verwijderd, privacytekst | Vercel-instelling en component |
+| R11 | Geluid op eigen initiatief | Studie- of mentortaak | Luisteruitleg start niet automatisch; tekst blijft leesbaar; geluid uitschakelbaar | Toegevoegd aan scope op verzoek |
+| R12 | Publicatie | Studie- of mentortaak | Publieke GitHub-code, productie op Vercel, footerlink, course-check met testrecord | Releasecontrole |
+| R13 | Menselijk teamwerk | Studie- of mentortaak | Elk lid gemergede code-PR, bevestigde teamafspraken | Nog door team uit te voeren |
+| R14 | Menselijke gebruikerstest | Studie- of mentortaak | Een echte proefpersoon voert twee taken uit; observaties en aanpassingen vastgelegd | Script klaar; test nog uit te voeren |
 
-R13 and R14 are not met automatically. The team may still change this working version. Publishing a working website is not the same as handing in for the course.
+R13 en R14 zijn geen automatisch behaalde eisen. Deze werkversie mag het team eerst aanpassen. Publiceren van een werkende website is geen indiening bij de cursus.
