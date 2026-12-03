@@ -29,12 +29,12 @@ Resultaat taak 1: **gelukt zonder hulp**, maar via een omweg (bevinding 1).
 
 ## What we changed, and the retest
 
-1. **Zoeken op een fase vond niets: opgelost** in pull request #PR_NUMMER. Een zoekwoord dat in de naam van een fase staat ("plannen", "examens") toont nu ook de methodes van die fase. Een nieuwe browsertest controleert dat `/methodes?q=plannen` "Maak je weekplanning" toont. Gekozen als belangrijkste bevinding omdat ze de kern van taak 1 raakt: een passende methode vinden.
+1. **Zoeken op een fase vond niets: opgelost** in pull request #3. Een zoekwoord dat in de naam van een fase staat ("plannen", "examens") toont nu ook de methodes van die fase. Een nieuwe browsertest controleert dat `/methodes?q=plannen` "Maak je weekplanning" toont. Gekozen als belangrijkste bevinding omdat ze de kern van taak 1 raakt: een passende methode vinden.
 2. **Knop slaat de uitleg over: niet opgelost.** Laag risico en de tabbladen volgen dezelfde vier lagen. Opgenomen als opvolgpunt in D7.
 3. **Woordafbreking in het weekschema: niet opgelost.** Bewuste keuze: afbreken voorkomt overloop op 390 px (zie de kalenderfix in de vorige ronde).
 4. **"Ziel" zonder uitleg: niet opgelost.** Tekstkeuze voor het team. Opgenomen als opvolgpunt in D7.
 
-**Hertest:** volgt na het mergen en deployen van #PR_NUMMER: dezelfde taak, dezelfde omstandigheden, met datum.
+**Hertest:** volgt na het mergen en deployen van #3: dezelfde taak, dezelfde omstandigheden, met datum.
 
 ## The release check
 
@@ -42,7 +42,7 @@ Toestel en browser: laptop met de Chromium-browser van de Claude-desktopapp, en 
 
 Toetsenbord en telefoonbreedte: taak 1 op 390 px zonder horizontaal scrollen (pagina exact 390 px breed); de focusrand is zichtbaar op het menu. Taak 2 enkel met toetsenbord en op telefoonbreedte is gecontroleerd door de CI-browserchecks, niet met de hand.
 
-Beslissing: release, met opvolgpunten: een test met een echte eerstejaarsstudent en de hertest na #PR_NUMMER.
+Beslissing: release, met opvolgpunten: een test met een echte eerstejaarsstudent en de hertest na #3.
 
 ## Not tested yet
 
