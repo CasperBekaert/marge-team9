@@ -1,50 +1,46 @@
-# D7 · Handover note
-
-Written by: Casper (English version: Gilles)
-
-Working version, not handed in yet.
+# D7 · Overdracht — werkversie, niet ingediend
 
 ## Who owns what
 
-Casper currently manages the repository and hosting; the team's roles are in D0.
+Casper beheert momenteel repository en hosting; inhoudelijke teamverantwoordelijkheden zijn voorstellen in D0.
 
 Repository: https://github.com/CasperBekaert/marge-team9
-Public URL: https://marge-team9.vercel.app
-Admin: /admin. The admin login details are given to Casper separately and locally; never in this repository.
+Publieke URL: https://marge-team9.vercel.app
+Beheer: /admin. Beheerdersgegevens worden apart en lokaal aan Casper bezorgd; nooit in deze repository.
 
-### Working locally
+### Lokaal werken
 
-Node 22, at least 22.23.5; `npm ci`; your own .env.local following .env.example; `npm run dev`. The guard only allows a local database for development commands. Changing the schema: `npm run migrate:create`, review the migration, `npm run migrate`, `npm run generate`, commit. Checks: `npm run lint`, `npm run typecheck`, `npm test`. CI builds the site and checks the schema and migrations, the AI note, the content and the browser behaviour.
+Node 22, minimaal 22.23.5; `npm ci`; eigen .env.local volgens .env.example; `npm run dev`. De guard gebruikt uitsluitend een lokale database voor ontwikkelcommando’s. Schemawijziging: `npm run migrate:create`, migratie beoordelen, `npm run migrate`, `npm run generate`, commit. Controle: `npm run lint`, `npm run typecheck`, `npm test`. CI bouwt de site, controleert schema en migraties, AI-note, inhoud en browsergedrag.
 
-### Publishing and recovering
+### Publiceren en herstellen
 
-Code goes through a branch and a pull request with an AI note; read the checks, then merge into main. Vercel builds with Node 22, runs the migrations and seeds the production content once. Neon Free is connected; preview branches keep previews apart from production. Blob is available for CMS media. Secrets stay in Vercel. Never wipe a database to fix a deploy. To recover, make a fix in a pull request and a new build; do not put back old code without checking that it works with the current schema.
+Code via branch en PR met AI-note; checks lezen, daarna merge naar main. Vercel bouwt met Node22, voert migraties uit en seedt de productie-inhoud eenmaal. Neon Free is gekoppeld; previewbranches isoleren previews van productie. Blob is beschikbaar voor CMS-media. Geheimen blijven in Vercel. Geen databases wissen om een deploy te repareren. Bij herstel een correctie-PR en nieuwe build; geen oude code terugzetten zonder compatibiliteit met het actuele schema te controleren.
 
 ## Left out, and in which order
 
-First real team reviews and the user test; after that, possibly e-mail and regular authentication, only as a follow-up project. No payments or official bookings.
+Eerst echte teamreviews en gebruikerstest; daarna eventuele e-mail en reguliere authenticatie alleen als vervolgproject. Geen betalingen of officiële reserveringen.
 
 ## How you will know it works
 
-Open /afspraak and create your own example group. Choose a free half-hour of the example mentor, save it, give the meeting a made-up name with T09-7LPS, propose it, switch roles and confirm. Or use two browsers: the mentor creates a group and shares the joining code, the mentee joins. The personal access code is a secret and does not belong in a shareable URL or in a report. Use the code on another device through Terugkomen (Come back).
+Open /afspraak en maak een eigen voorbeeldgroep. Kies een vrij halfuur van de voorbeeldmentor, sla op, geef het gesprek een verzonnen naam met T09-7LPS, stel voor, wissel rol en bevestig. Of gebruik twee browsers: mentor maakt groep, deelt koppelcode, mentee sluit aan. Persoonlijke toegangscode is een geheim en hoort niet in de deelbare URL of het verslag. Gebruik de code op een ander toestel via Terugkomen.
 
-### Technical release
+### Technische release
 
-The automated and online checks are in D6, with evidence. The audio is hosted locally; no ElevenLabs key is needed for it. Use Node 22.23.5 or newer within Node 22. The five moderate audit findings in the migration tool chain are listed in D6.
+De geautomatiseerde en online controles staan met bewijs in D6. Audio is lokaal gehost; hiervoor is geen ElevenLabs-sleutel nodig. Gebruik Node 22.23.5 of nieuwer binnen Node 22. De vijf middelzware auditmeldingen in de migratietoolketen zijn vermeld in D6.
 
-### Before the team really hands in
+### Voor de echte indiening door het team
 
-Confirm the members and roles in D0. Have every member make and review a real code pull request of their own. Run the human user test with the script in D6 and write down real findings. Check the UGent companion hand-in: the right URL, a public repository, the final commit, the documents, CI on that commit, the course check, and the review of the assigned team. According to the course, Team 9 evaluates Team 21 and Team 6 evaluates Team 9. Check that assignment again before handing in. This build session hands in nothing and does no peer review on behalf of people.
+Bevestig leden en rollen in D0. Laat elk teamlid een eigen echte code-PR maken en beoordelen. Voer de menselijke gebruikerstest uit met het script in D6 en noteer echte bevindingen. Controleer de UGent companion-hand-in: juiste URL, publiek repo, definitieve commit, documenten, CI op die commit, course-check, review van het toegewezen team. Team 9 beoordeelt volgens de geraadpleegde cursus Team 21; Team 6 beoordeelt Team 9. Verifieer die toewijzing opnieuw vóór indiening. Deze sessie dient niets in en voert geen collegiale review namens mensen uit.
 
-### Check-in A, extra check on 24 November 2026
+### Check-in A — aanvullende controle op 24 november 2026
 
-Not handed in yet and not fully ready. The four official checks were read in [Check-in A](https://betterwebsitesv2.vercel.app/learn/building-better-websites-ugent/check-in-a-set-up-your-teams-repository-and-live-site).
+Nog niet ingediend en nog niet volledig klaar. De vier officiële checks zijn gelezen in [Check-in A](https://betterwebsitesv2.vercel.app/learn/building-better-websites-ugent/check-in-a-set-up-your-teams-repository-and-live-site).
 
-- Live site and team code T09-7LPS: present. Code changes go through a pull request with an AI note.
-- Starter: the code and git history come from course-2026-autumn; however, GitHub returns no template_repository. The expected "generated from" label is missing. No course check has run yet, so treat recognition of the starter as an open point. Keep this repository and its history until it is clear whether the teacher or the checker accepts it.
-- Access: all team members must link their GitHub account and accept an invitation to the repository; the teacher, jnmoons, must be invited too. Access for the course's checks app is not confirmed yet.
-- D0: the roles and pairs are written down for our three members. Each member must agree with their own name and date.
-- Course portal: roles not chosen yet; repository and live URL not linked yet; A, H1, H2 and Final show "Nothing handed in yet" and no deadline.
-- Set-up beyond the four card checks: everyone must be able to start the site locally. The automatic clean-up of Neon previews still needs NEON_API_KEY. NEON_PROJECT_ID is set as an Actions variable; creating and assigning the key is still open. At this check, the Blob token is limited to Production, as the course asks.
+- Live site en teamcode T09-7LPS: aanwezig. Codewijzigingen lopen via PR met AI-note.
+- Starter: code en gitgeschiedenis stammen van course-2026-autumn; GitHub retourneert echter geen template_repository. Het verwachte 'generated from'-label ontbreekt. Er is nog geen cursuscheck uitgevoerd: behandel starterherkenning dus als open punt. Behoud deze repository en geschiedenis totdat duidelijk is of de docent/checker dit accepteert.
+- Toegang: alleen CasperBekaert is collaborator; geen open uitnodigingen. Alle echte teamleden moeten hun GitHub koppelen en een repository-uitnodiging accepteren; docent jnmoons moet eveneens worden uitgenodigd. Toegang voor de course checks-app is nog niet bevestigd.
+- D0: officiële rollen en werkparen zijn voorgesteld; alleen voornamen in de actuele versie. Ieder lid moet zelf akkoord geven met datum. De identiteit van het generiek getoonde zesde lid moet eerst met de docent worden opgehelderd.
+- Cursusportaal: alle rollen nog ongekozen; repository/live URL nog niet gekoppeld; A, H1, H2 en Final tonen 'Nothing handed in yet' en geen deadline.
+- Setup buiten de vier kaartchecks: iedereen moet lokaal kunnen starten. Automatische Neon-previewopruiming mist nog NEON_API_KEY. NEON_PROJECT_ID is als Actions-variable ingesteld; het aanmaken/toekennen van de sleutel is nog open. Blob-token is bij deze controle beperkt tot Production, conform de cursus.
 
-Real user tests, retests and a code pull request per member belong to the later steps, not all of them to A. Hand-in 2 also includes the heuristic evaluation of Team 21; Team 6 evaluates us.
+Echte gebruikerstests, hertests en een code-PR per teamlid zijn voor de latere stappen, niet allemaal al voor A. Voor H2 hoort ook de heuristische evaluatie van Team 21 erbij; Team 6 evalueert ons.
