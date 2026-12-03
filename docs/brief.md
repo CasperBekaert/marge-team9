@@ -1,22 +1,24 @@
-# D1 · Projectbrief
+# D1 · Brief
+
+Written by: Casper (English version: Gilles)
 
 ## What the site is for
 
-Marge helpt eerstejaarsstudenten overzicht maken in een volle studieweek. Het combineert praktische studiemethodes met een gedeelde planner voor een mentorgesprek. De inhoud bouwt voort op Ziels aangeleverde Claude-artifact over coaching en diversiteit. Het is een zelfstandig studieproject, geen officiële universiteitsdienst.
+Marge helps first-year students get an overview of a busy study week. It combines practical study methods with a shared planner for a meeting with a mentor. The content builds on a Claude artifact about coaching and diversity that Ziel provided. It is an independent student project, not an official university service.
 
 ## Its users
 
-Een eerstejaarsstudent zoekt houvast zonder een ingewikkeld product te leren. Een ouderejaarsmentor wil samen een haalbaar moment vinden en de student helpen keuzes te maken. Zowel studenten met weinig tijd als studenten die uitleg liever beluisteren moeten kunnen beginnen.
+A first-year student looks for something to hold on to, without having to learn a complicated product. A senior-year mentor wants to find a workable moment together and help the student make choices. Both students with little time and students who prefer to listen to an explanation must be able to get started.
 
 ## The two tasks, ranked
 
-1. Een passende studiemethode vinden: filter op fase, soort en zoekterm, lees de methode en ga naar het werkblad. Mislukken kost overzicht en kan leiden tot een onhaalbare studieaanpak.
-2. Samen een mentorgesprek plannen: mentor maakt groep, mentee sluit aan, beiden bewaren vrije halfuren, één stelt voor en de ander bevestigt. Mislukken veroorzaakt misverstanden of dubbele afspraken.
+1. Find a suitable study method: filter by phase, type and search term, read the method and go to its worksheet. If this fails, the student loses their overview and may end up with a study approach that does not work.
+2. Plan a mentor meeting together: the mentor creates a group, the mentee joins, both save their free half-hours, one proposes a moment and the other confirms it. If this fails, it causes misunderstandings or double appointments.
 
 ## Constraints
 
-Uitsluitend verzonnen namen en testafspraken; geen betalingen, geen nieuwe betaalde abonnementen, geen echte persoonlijke of studiegegevens. Publieke broncode zonder sleutels. Nederlands als hoofdtaal. Publiek lezen en filteren werkt zonder JavaScript. Gedeelde afspraken vereisen JavaScript en de database. Audio speelt uitsluitend na een bewuste klik.
+Only made-up names and test appointments; no payments, no new paid subscriptions, no real personal or study data. Public source code without keys. Dutch is the main language of the site. Reading and filtering the public pages works without JavaScript. Shared appointments need JavaScript and the database. Audio only plays after a deliberate click.
 
 ## Not in this version
 
-Geen officiële mentorregistratie, e-mails, automatische videolinks, echte bibliotheekreservering, agenda-synchronisatie, medische coaching of studentdossier. Persoonlijke studieplanners staan op het eigen toestel; gedeelde afspraken in Postgres. Menselijke gebruikerstest, individuele codebijdragen en indiening gebeuren pas door het team.
+No official mentor registration, e-mails, automatic video links, real library room booking, calendar sync, medical coaching or student file. Personal study planners are stored on the user's own device; shared appointments in Postgres. The human user test, individual code contributions and the hand-ins are done by the team itself.
