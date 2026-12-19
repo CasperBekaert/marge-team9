@@ -24,6 +24,18 @@ Volgens de cursuspagina evalueert Team 6 onze site. Die evaluatie is nog niet in
 | B2 | Hij wilde meer afbeeldingen. | De pagina's zijn tekstrijk. | Of beelden helpen om een methode te kiezen, of alleen mooier zijn. |
 | B3 | Hij wilde TimeEdit in de site, om te zien welke uren hij les heeft. | Lessen met de hand overtypen is te veel werk om te beginnen. | Of studenten hun rooster vlot als bestand kunnen downloaden. |
 
+### Externe feedback, doorgegeven op 19 december 2026
+
+Iemand buiten het team bekeek de site en gaf opmerkingen aan Gilles. Toestel, browser en of de hoofdtaak zonder hulp lukte, zijn nog niet genoteerd.
+
+| # | Wat die persoon zei | Wat wij denken dat het betekent | Wat we niet zeker weten |
+|---|---|---|---|
+| E1 | Het audiofragment van een minuut moet een video worden die alles visueel uitlegt. | Bevestigt B1: twee mensen willen de uitleg zien in plaats van horen. | Of bezoekers de video ook starten. |
+| E2 | Wie een planner afdrukt, krijgt de hele pagina in plaats van alleen de planning, deadlines of leerstoflijst. | De knop Afdrukken / PDF deed niet wat ze beloofde. | Hoe het afdrukt vanaf een telefoon. |
+| E3 | "Liever op papier?" mag weg, want het biedt geen meerwaarde. | Elke planner heeft al een afdrukknop. | |
+| E4 | In de leerstoflijst wil die persoon één keer een vak invullen en er daarna hoofdstukken aan toevoegen. | Het vak telkens opnieuw kiezen kost tijd en verbergt de structuur. | |
+| E5 | De weekplanner moet standaard een lege week tonen, van 0:00 tot en met 23:30, per halfuur. | Zonder raster zie je niet waar er nog ruimte is. | Of een volledige dag op een telefoon niet te lang is. |
+
 ### Technische controle van 19 december 2026
 
 | # | Wat er gebeurde | Wat wij denken dat het betekent | Wat we niet zeker weten |
@@ -40,7 +52,11 @@ Tijdens implementatie gevonden en hersteld: JSX-fout in lokale planner, nullable
 | # | Opgelost? | Waarom, en wat er veranderde |
 |---|---|---|
 | B3 | klaar, nog niet live | Gekozen als belangrijkste verbetering. De weekplanner leest nu een kalenderbestand van je lesrooster en zet de lessen van één week in je planning (pull request #6, nog te mergen). |
-| B1 | niet opgelost | Eerst B3, omdat die de gebruiker werk bespaart. De gesproken tekst is wel al leesbaar op de pagina. Opnieuw bekijken na de volgende test. |
+| B1, E1 | klaar, nog niet live | De startpagina toont een video van 58 seconden met ondertitels, in plaats van het audiofragment (pull request #7, nog te mergen). |
+| E2 | klaar, nog niet live | Elke planner drukt alleen zichzelf af; de week past op één A4 (pull request #8, nog te mergen). |
+| E3 | klaar, nog niet live | Verwijderd (pull request #8). |
+| E4 | klaar, nog niet live | Je voegt een vak toe en daarna hoofdstukken bij dat vak. Bestaande lijsten worden per vak gegroepeerd (pull request #8). |
+| E5 | klaar, nog niet live | De week toont altijd alle halfuren van 0:00 tot en met 23:30. Een klik op een leeg halfuur vult dag en tijd in (pull request #8). |
 | B2 | niet opgelost | We willen eerst weten of beelden helpen om te kiezen. Vraag in de volgende test. |
 | T1 | niet opgelost | De taak lukt, maar kost te veel stappen. Een tweede knop onder het rooster of bediening met pijltjes is de volgende stap. |
 | T2 | niet opgelost | Te verbeteren vóór de finale hand-in. |
