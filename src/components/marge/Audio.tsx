@@ -140,36 +140,3 @@ export function FocusSound() {
     </aside>
   )
 }
-export function AudioGuide({
-  src,
-  title,
-  transcript,
-}: {
-  src: string
-  title: string
-  transcript: string
-}) {
-  const [error, setError] = useState(false)
-  return (
-    <section className="audio-guide">
-      <div className="audio-label">
-        <span aria-hidden="true">◖))</span>
-        <div>
-          <p className="eyebrow">Liever even luisteren?</p>
-          <h2>{title}</h2>
-        </div>
-      </div>
-      <audio controls preload="none" aria-label={title} onError={() => setError(true)}>
-        <source src={src} type="audio/mpeg" />
-      </audio>
-      {error && <p role="alert">De audio kon niet laden. Lees de tekst hieronder.</p>}
-      <details>
-        <summary>Lees de gesproken tekst</summary>
-        <p>{transcript}</p>
-      </details>
-      <p className="smallprint">
-        Synthetische vertelstem · gemaakt met <a href="https://elevenlabs.io/">ElevenLabs</a>.
-      </p>
-    </section>
-  )
-}

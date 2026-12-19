@@ -1,5 +1,5 @@
-import { AudioGuide } from '@/components/marge/Audio'
-import { introTranscript } from '@/content/audio'
+import { VideoGuide } from '@/components/marge/VideoGuide'
+import { introTranscript } from '@/content/video'
 import Link from 'next/link'
 import { WeekIllustration, StudyQuiz } from '@/components/marge/StudyTools'
 export default function Home() {
@@ -39,8 +39,8 @@ export default function Home() {
             Het verhaal achter Marge
           </Link>
         </div>
-        <AudioGuide
-          src="/audio/marge-intro.mp3"
+        <VideoGuide
+          name="marge-uitleg"
           title="Marge in één minuut."
           transcript={introTranscript}
         />
