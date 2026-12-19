@@ -1,6 +1,7 @@
 'use client'
 import { useEffect, useState, useRef, type FormEvent } from 'react'
 import { commonSlots } from '@/lib/marge/scheduling'
+import { AvailabilityGrid } from './AvailabilityGrid'
 import { playSaved } from './Audio'
 import { MapEmbed } from './StudyTools'
 type Person = { id: number; name: string; role: 'mentor' | 'mentee'; availability: string[] }
@@ -63,6 +64,7 @@ export function MentorPlanner() {
   const [mode, setMode] = useState('join')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
+  const [saveError, setSaveError] = useState('')
   const [message, setMessage] = useState('')
   const [slots, setSlots] = useState<string[]>([])
   const [dirty, setDirty] = useState(false)
@@ -71,6 +73,8 @@ export function MentorPlanner() {
   const [demoTokens, setDemoTokens] = useState<{ mentee: string; mentor: string } | null>(null)
   async function call(action: string, data: Record<string, unknown> = {}, access = token) {
     setBusy(true)
+    setSaveError('')
+    const report = action === 'availability' ? setSaveError : setError
     setError('')
     setMessage('')
     try {
@@ -83,10 +87,18 @@ export function MentorPlanner() {
         body: JSON.stringify({ action, ...data }),
       })
       const result = await response.json()
-      if (!response.ok) throw new Error(result.error || 'Het verzoek lukte niet.')
+      if (!response.ok) {
+        report(result.error || 'Het verzoek lukte niet. Probeer het opnieuw.')
+        return null
+      }
       return result
-    } catch (e) {
-      setError(e instanceof Error ? e.message : 'Geen verbinding. Probeer opnieuw.')
+    } catch {
+      // The server might have saved the change even if its answer never arrived.
+      report(
+        action === 'availability'
+          ? 'Geen bevestiging ontvangen. Je keuze staat nog in het rooster. Controleer je internetverbinding en bewaar opnieuw.'
+          : 'Geen antwoord ontvangen. Controleer je internetverbinding en probeer het opnieuw.',
+      )
       return null
     } finally {
       setBusy(false)
@@ -202,16 +214,6 @@ export function MentorPlanner() {
     d.setDate(d.getDate() + i)
     return d
   })
-  const times = Array.from(
-    { length: 26 },
-    (_, i) => `${String(8 + Math.floor(i / 2)).padStart(2, '0')}:${i % 2 ? '30' : '00'}`,
-  )
-  function slotISO(day: Date, time: string) {
-    const d = new Date(day)
-    const [h, m] = time.split(':').map(Number)
-    d.setHours(h, m, 0, 0)
-    return d.toISOString()
-  }
   return (
     <div id="plan-gesprek">
       <noscript>
@@ -352,6 +354,7 @@ export function MentorPlanner() {
               <button
                 className="quiet-button"
                 onClick={() => {
+                  setSaveError('')
                   setState(null)
                   setToken('')
                   try {
@@ -408,12 +411,10 @@ export function MentorPlanner() {
               <div>
                 <h3>Wanneer kan jij?</h3>
                 <p className="muted">
-                  Kies vrije halfuren. Klik nogmaals om een halfuur weg te halen.
+                  Kies de halfuren waarop je vrij bent. Kies een halfuur opnieuw om het weg te
+                  halen.
                 </p>
               </div>
-              <button className="button small" onClick={save} disabled={busy || !dirty}>
-                {busy ? 'Bewaren…' : dirty ? 'Bewaar beschikbaarheid' : 'Alles opgeslagen'}
-              </button>
             </div>
             <div className="tool-actions">
               <button
@@ -445,45 +446,39 @@ export function MentorPlanner() {
                 (Brussel).
               </p>
             )}
-            <div className="calendar-scroll">
-              <div className="availability">
-                <span>Tijd</span>
-                {days.map((d) => (
-                  <span key={d.toISOString()}>
-                    {d.toLocaleDateString('nl-BE', { weekday: 'short', day: 'numeric' })}
-                  </span>
-                ))}
-                {times.map((t) => (
-                  <div key={t} style={{ display: 'contents' }}>
-                    <span>{t}</span>
-                    {days.map((d) => {
-                      const iso = slotISO(d, t)
-                      return (
-                        <button
-                          key={iso}
-                          className="slot"
-                          disabled={Date.parse(iso) <= Date.now()}
-                          aria-label={`${d.toLocaleDateString('nl-BE', { weekday: 'long', day: 'numeric', month: 'long' })} ${t}`}
-                          aria-pressed={slots.includes(iso)}
-                          onClick={() => {
-                            setSlots((s) =>
-                              s.includes(iso) ? s.filter((v) => v !== iso) : [...s, iso],
-                            )
-                            setDirty(true)
-                          }}
-                        >
-                          {slots.includes(iso) ? 'Vrij' : ''}
-                        </button>
-                      )
-                    })}
-                  </div>
-                ))}
-              </div>
+            <AvailabilityGrid
+              key={week}
+              busy={busy}
+              days={days}
+              slots={slots}
+              onToggle={(iso) => {
+                setSlots((s) => (s.includes(iso) ? s.filter((v) => v !== iso) : [...s, iso]))
+                setDirty(true)
+                setMessage('')
+              }}
+            />
+            {saveError && (
+              <p role="alert" className="error">
+                {saveError}
+              </p>
+            )}
+            <div className="availability-actions">
+              <button
+                className="button small"
+                onClick={() => {
+                  if (!busy && dirty) void save()
+                }}
+                aria-disabled={busy || !dirty}
+              >
+                {!dirty ? 'Alles opgeslagen' : busy ? 'Bewaren…' : 'Bewaar beschikbaarheid'}
+              </button>
+              <p className="smallprint">
+                {dirty && !saveError && 'Je wijzigingen zijn nog niet opgeslagen. '}
+                <span className="swipe-hint">
+                  Op je telefoon kan je het rooster horizontaal verschuiven.
+                </span>
+              </p>
             </div>
-            <p className="smallprint" style={{ marginTop: 18 }}>
-              {dirty ? 'Je wijzigingen zijn nog niet opgeslagen.' : ''} Elk vakje is 30 minuten. Op
-              je telefoon kan je het rooster horizontaal verschuiven.
-            </p>
           </section>
           <div className="split" style={{ marginTop: 35 }}>
             <section className="tool">
