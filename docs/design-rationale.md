@@ -56,6 +56,8 @@ De gebruiker van 19 december wilde meteen zien waar nog tijd vrij was (D6, E5). 
 
 Bij het afdrukken verdwijnen de andere planners en de navigatie (E2). De leerstoflijst groepeert hoofdstukken per vak zodat je de vaknaam één keer invoert (E4). De video met ondertitels en tekst vervangt de gesproken intro op vraag van beide deelnemers (B1 en E1).
 
+Het afsprakenrooster op `/afspraak` heeft één tabstop voor alle halfuren. Met de pijltjestoetsen kies je een dag en uur. Met Enter of Spatie zet je “Vrij” aan of uit. Tab gaat naar de bewaarknop en Shift+Tab brengt je terug naar hetzelfde vakje. De dag en het uur blijven bij het scrollen zichtbaar. Zo blijft de route naar bewaren even kort, ongeacht het gekozen uur (D6, T1).
+
 ## The principles we applied
 
 1. **Zichtbare status** (Nielsen). Elk gesprek zegt in woorden waar het staat: "Wacht op bevestiging", "Bevestigd" of "Geannuleerd". Waar: `/afspraak`, Jouw gesprekken.
@@ -74,7 +76,7 @@ Bij het afdrukken verdwijnen de andere planners en de navigatie (E2). De leersto
 | Bezig | De knoppen staan uit tot het antwoord er is. |
 | Ongeldig | Wie zijn beschikbaarheid wijzigde maar niet bewaarde, ziet "Bewaar eerst je gewijzigde beschikbaarheid." |
 | Vol | "Een van jullie heeft op dit moment al een voorstel of afspraak. Kies een ander halfuur." |
-| Mislukt | "Opslaan is niet gelukt. Je invoer blijft staan. Probeer opnieuw; dubbel verzenden maakt geen dubbele afspraak." Valt de verbinding helemaal weg, dan toont de site nu de Engelse melding "Failed to fetch". Dat is nog te verbeteren (D6, T2). |
+| Mislukt | Zonder antwoord is het onzeker of de server de wijziging ontving. Bij het bewaren van halfuren staat bij de knop “Geen bevestiging ontvangen. Je keuze staat nog in het rooster. Controleer je internetverbinding en bewaar opnieuw.” Bij andere acties verschijnt “Geen antwoord ontvangen. Controleer je internetverbinding en probeer het opnieuw.” (D6, T2). |
 | Herhaald | Hetzelfde verzoek twee keer sturen geeft één gesprek. |
 | Bewaard | "Voorstel opgeslagen. De andere persoon kan nu bevestigen." Onder de knop staat dat er geen e-mail verstuurd wordt. |
 

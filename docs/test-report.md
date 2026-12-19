@@ -58,17 +58,19 @@ Op **19 december 2026** controleerde Codex de gepubliceerde [versie 702c2f5](htt
 | E2 en E3 | [#8](https://github.com/CasperBekaert/marge-team9/pull/8) drukt één planner af en schrapt de extra papiersectie. | In Chrome vier aparte afdrukken gemaakt met de live opmaak. Bij lege planners pasten week, deadlines en leerstof elk op één A4. De blokplanner gebruikte twee pagina’s. |
 | E4 en E5 | [#8](https://github.com/CasperBekaert/marge-team9/pull/8) groepeert hoofdstukken per vak en toont alle halve uren. | Lokaal bleven oude hoofdstukken na omzetting en herladen bewaard. Live 336 vakjes geteld. Dinsdag 23.30 uur selecteren vulde de eindtijd 00.00 uur in. |
 | B2 | Uitgesteld. De vraag naar meer afbeeldingen zegt nog niet welke beelden helpen. | Vraag bij de hertest waar een illustratie het kiezen gemakkelijker had gemaakt. |
-| T1 | Open. Het rooster is bedienbaar, maar de afstand hangt af van tijd en weekdag. | Bij de proef op zaterdag waren vanaf zondag 15.00 uur 16 keer Shift+Tab nodig om te bewaren. Eerdere proef met meer actieve dagen telde ongeveer 100 stappen. Test een kortere route. |
-| T2 | Open. Bij een netwerkfout toont het formulier de technische melding van de browser. | Lokaal offline opnieuw ‘Failed to fetch’ gezien. Na herstel van de verbinding lukte bewaren met de bestaande keuze. Geef aan dat de keuze nog niet bewaard is en probeer opnieuw. |
+| T1 | Opgelost. Het rooster is één tabstop. Pijltjes verplaatsen de focus, Spatie of Enter selecteert een halfuur. | Van zondag 15.00 uur naar bewaren ging eerst met 16 keer Shift+Tab. Bij de lokale hertest op 390 en 1100 px volstond één Tab. Shift+Tab keert terug naar het gekozen vakje. [Focus in het rooster op 1100 px](img/afspraak-rooster-1100.png). |
+| T2 | Opgelost. Als er geen antwoord komt, blijft de keuze staan en verschijnt een Nederlandse uitleg bij de bewaarknop. | In Chrome de verbinding verbroken vóór het bewaren. Na herstel met Enter opnieuw bewaard en na herladen hetzelfde halfuur teruggevonden op beide breedtes. [Herstelmelding op 390 px](img/afspraak-herstel-390.png). |
 | T3 | Open. De markering en de kaartlink moeten samen worden aangepast. | De kaart laadde na een klik. Het beeld en het geschreven adres komen niet overeen. Controleer beide links na aanpassing. |
 | T4 | Open. Geef elke fase een onderscheidende tabtitel. | De inhoud en de hoofdtitels zijn wel verschillend. |
 
 Ook gecontroleerd op 19 december: [#4](https://github.com/CasperBekaert/marge-team9/pull/4) geeft bij een leeg zoekresultaat een uitweg. Met ‘xyzxyz’ binnen Examens verdwenen de resultaten. Met behoud van die fase verschenen weer zeven methodes. Na [#5](https://github.com/CasperBekaert/marge-team9/pull/5) gaf `/clinics` een 404.
 
+**Aanvullende lokale hertest van T1 en T2 op 19 december 2026.** In twee lokale voorbeeldgroepen op 390 en 1100 px lukte na de verbindingsproef telkens ook het voorstellen, bevestigen en annuleren. De [automatische browsertest](../tests/e2e/mentor-grid.spec.ts) onderschept het bewaarverzoek en controleert ook deselecteren, de terugweg met Shift+Tab en de toegankelijkheid van het geopende rooster met axe. Een schermlezer en een fysieke telefoon blijven aparte controles.
+
 ## The release check
 
 - **Omgeving.** 19 december 2026, [live site](https://marge-team9.vercel.app/), productiecommit `702c2f5` op Vercel. Geautomatiseerde Chrome-sessies op macOS met breedtes 390 en 1100 px, toetsenbord en verzonnen gegevens. De smalle weergave is een browservenster op de laptop.
-- **Resultaat.** Beide taken lukten op beide breedtes. De focus was zichtbaar op de gebruikte bedieningselementen. Geen horizontale paginaoverloop op de 24 gecontroleerde adressen. De kaart wijst naar de verkeerde plek. De verbindingstest en de toetsenbordroute vragen opvolging.
+- **Resultaat.** Beide taken lukten op beide breedtes. De focus was zichtbaar op de gebruikte bedieningselementen. Geen horizontale paginaoverloop op de 24 gecontroleerde adressen. De kaart wijst naar de verkeerde plek. De opvolging van de verbindingstest en de toetsenbordroute staat bij T1 en T2.
 - **Besluit.** Laat de oefenversie bereikbaar. Corrigeer de locatie vóór de finale beoordeling. Herhaal de twee taken na de correcties en noteer de productiecommit van de uiteindelijke versie.
 
 ### Technisch bewijs
