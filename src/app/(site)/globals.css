@@ -647,36 +647,142 @@ input[type='radio'] {
   color: var(--white);
   border-color: var(--ink);
 }
-.week-board {
+.week-form {
+  background: var(--white);
+  padding-bottom: 12px;
+}
+.week-scroll {
+  overflow-x: auto;
+  margin-top: 12px;
+}
+/* One row per half hour. The print styles make the rows smaller, so a whole day fits on one page. */
+.week-grid {
+  --row: 24px;
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 8px;
-  margin-top: 25px;
+  grid-template-columns: 52px repeat(7, minmax(78px, 1fr));
+  min-width: 640px;
 }
-.day-column {
-  min-height: 160px;
-  border-top: 2px solid var(--ink);
-  padding-top: 12px;
-}
-.day-column h4 {
+.week-day-name {
+  display: block;
+  height: 34px;
+  margin: 0;
+  padding: 6px 4px;
   font-size: 14px;
-  margin: 0 0 12px;
+  font-weight: 650;
+  letter-spacing: 0;
+  text-align: center;
+  border-bottom: 2px solid var(--ink);
+}
+.week-times {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: var(--white);
+}
+.week-times span:not(.week-day-name) {
+  display: block;
+  height: var(--row);
+  padding-right: 8px;
+  font-size: 12px;
+  line-height: var(--row);
+  text-align: right;
+  color: var(--muted);
+}
+.week-rows {
+  position: relative;
+  border-left: 1px solid var(--line);
+}
+.week-day:last-child .week-rows {
+  border-right: 1px solid var(--line);
+}
+.week-cell {
+  height: var(--row);
+  border-bottom: 1px dotted var(--line);
+  cursor: pointer;
+}
+.week-cell:nth-child(even) {
+  border-bottom-style: solid;
+}
+.week-cell:hover {
+  background: var(--blue-pale);
 }
 .plan-block {
-  width: 100%;
+  position: absolute;
+  top: calc(var(--row) * var(--start));
+  left: 2px;
+  right: 2px;
+  height: calc(var(--row) * var(--rows) - 2px);
+  overflow: hidden;
   text-align: left;
   border: 0;
   border-left: 3px solid var(--blue);
   border-radius: 4px;
-  padding: 10px 8px;
-  margin-bottom: 7px;
+  padding: 3px 5px;
   background: var(--blue-pale);
-  font-size: 14px;
+  font-size: 13px;
+  line-height: 1.25;
   overflow-wrap: anywhere;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.plan-block:focus-visible {
+  outline-offset: 1px;
+  z-index: 1;
+}
+.plan-block b {
+  font-weight: 650;
+}
+.plan-block[data-short='true'] {
+  padding-block: 1px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+.plan-block[data-short='true'] span {
+  display: none;
 }
 .plan-block span {
-  display: block;
   font-size: 12px;
+}
+.chapter-feedback {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+}
+.chapter-subjects {
+  display: grid;
+  gap: 20px;
+}
+.chapter-subject {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+}
+.chapter-subject-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+.chapter-subject-head h4 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 650;
+}
+.chapter-subject-head .quiet-button {
+  margin-left: auto;
+}
+.chapter-add {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 14px;
+  margin-top: 16px;
+}
+.chapter-add .field {
+  flex: 1 1 240px;
 }
 .plan-block[data-kind='activiteiten'] {
   background: var(--pink);
@@ -1080,12 +1186,6 @@ input[type='radio'] {
   .page-intro {
     padding-block: 45px 35px;
   }
-  .week-board {
-    grid-template-columns: 1fr 1fr;
-  }
-  .day-column {
-    min-height: 85px;
-  }
   .method-list {
     grid-template-columns: 1fr;
   }
@@ -1162,8 +1262,53 @@ input[type='radio'] {
     padding: 15px 0;
     display: block;
   }
-  .week-board {
-    grid-template-columns: repeat(7, 1fr);
+  .print-hide,
+  .timetable-import,
+  .quiet-button,
+  .chapter-feedback,
+  .tool-head .smallprint,
+  .planner-step,
+  .block-planner > .muted,
+  .week-tool > .smallprint {
+    display: none !important;
+  }
+  .week-tool {
+    margin: 0;
+    padding: 0;
+    border: 0 !important;
+  }
+  .week-scroll {
+    overflow: visible;
+  }
+  .week-grid {
+    --row: 4.9mm;
+    min-width: 0;
+    grid-template-columns: 11mm repeat(7, minmax(0, 1fr));
+  }
+  .week-times {
+    position: static;
+  }
+  .week-times span:not(.week-day-name) {
+    font-size: 9px;
+    color: black;
+  }
+  .week-cell {
+    border-color: #999;
+  }
+  .plan-block {
+    font-size: 10px;
+    padding: 1px 3px;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .plan-block[data-short='true'] {
+    font-size: 10px;
+  }
+  .plan-block span {
+    font-size: 9px;
+  }
+  .chapter-subject {
+    break-inside: avoid;
   }
   .tool {
     break-inside: avoid;
