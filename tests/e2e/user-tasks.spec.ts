@@ -126,3 +126,32 @@ test('block calendar paints, protects exams, undoes, renames and persists', asyn
     true,
   )
 })
+
+test('a timetable file fills the week, skips overlap and survives a reload', async ({ page }) => {
+  const calendar = [
+    'BEGIN:VCALENDAR',
+    'BEGIN:VEVENT',
+    'DTSTART:20270208T080000Z',
+    'DTEND:20270208T093000Z',
+    'SUMMARY:Testvak Economie',
+    'END:VEVENT',
+    'BEGIN:VEVENT',
+    'DTSTART:20270208T083000Z',
+    'DTEND:20270208T100000Z',
+    'SUMMARY:Testvak Overlap',
+    'END:VEVENT',
+    'END:VCALENDAR',
+  ].join('\r\n')
+  await page.goto('/planning')
+  await page.getByText('Neem je lesrooster over', { exact: true }).click()
+  const input = page.getByLabel('Kalenderbestand (.ics)', { exact: true })
+  await input.setInputFiles({ name: 'fout.ics', mimeType: 'text/calendar', buffer: Buffer.from('geen rooster') })
+  await expect(page.getByRole('alert').filter({ hasText: 'geen kalenderbestand' })).toBeVisible()
+  await input.setInputFiles({ name: 'rooster.ics', mimeType: 'text/calendar', buffer: Buffer.from(calendar) })
+  await expect(page.getByLabel('Week van', { exact: true })).toHaveValue('2027-02-08')
+  await page.getByRole('button', { name: 'Voeg deze lessen toe', exact: true }).click()
+  await expect(page.getByText('1 les toegevoegd aan je week. 1 les niet toegevoegd: er staat al iets op dat uur.')).toBeVisible()
+  await page.reload()
+  await expect(page.getByRole('button', { name: 'Testvak Economie, 09:00 tot 10:30, wijzigen', exact: true })).toBeVisible()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
+})

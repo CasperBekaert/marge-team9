@@ -13,7 +13,8 @@ export default function Privacy() {
         <p>
           Je weekplanning, deadlines, blokplanning en leerstoflijst worden opgeslagen in de lokale
           opslag van je browser. Ze gaan niet naar onze database. Wis je browsergegevens, dan
-          verdwijnen ook die lijsten. Download een kopie als je ze wil behouden.
+          verdwijnen ook die lijsten. Download een kopie als je ze wil behouden. Neem je een
+          lesrooster over uit een kalenderbestand, dan leest alleen je browser dat bestand.
         </p>
         <h2>Mentorgroepen en afspraken</h2>
         <p>
@@ -69,7 +70,7 @@ export default function Privacy() {
           Geef alleen de groepsnaam door, nooit je persoonlijke toegangscode. De teambeheerder is
           verantwoordelijk voor het beheer van deze cursusversie.
         </p>
-        <p className="smallprint">Laatst bijgewerkt: 24 november 2026.</p>
+        <p className="smallprint">Laatst bijgewerkt: 19 december 2026.</p>
       </article>
     </div>
   )
