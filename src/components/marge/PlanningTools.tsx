@@ -254,7 +254,8 @@ export function WeekPlanner() {
           </p>
         )}
       </div>
-      <div className="week-scroll">
+      {/* On a phone the week is wider than the screen: with focus, the arrow keys move it sideways. */}
+      <div className="week-scroll" role="region" aria-label="Je week, per halfuur" tabIndex={0}>
         <div className="week-grid">
           <div className="week-times" aria-hidden="true">
             <span className="week-day-name" />
