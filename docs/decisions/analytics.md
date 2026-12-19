@@ -1,33 +1,37 @@
-# D5a · Analytics
+# D5a · Paginabezoeken meten
+
+Written by: Casper, technisch bijgewerkt met Codex (AI) op 19 december 2026.
 
 ## The question
 
-Vinden studenten de methodes en afspraakpagina, en welke apparaten gebruiken zij?
+Bereiken studenten de methodes, de planners en de afspraakpagina, en op welke schermen moeten we die vooral testen?
 
 ## Options considered
 
-Geen analytics: eenvoudig, geen gebruikssignaal. Vercel: past bij hosting. Matomo: extra eigen beheer.
+- Zonder teller hebben we geen extra dienst nodig. Dan zien we alleen de mensen die meedoen aan tests.
+- Vercel Web Analytics telt bezochte paden en toesteltypes binnen de bestaande hosting. Op ons plan kunnen we geen eigen gebeurtenissen meten.
+- Bij een zelfgehoste Matomo-installatie beheren we de meting zelf. Dat vraagt een aparte installatie, updates en opvolging.
 
 ## The decision
 
-Besluit op 24 november 2026: Vercel Web Analytics voor paginabezoeken, zonder betaalde custom events.
+Op 24 november kozen we Vercel Web Analytics. Het project staat aan in [Vercel](https://vercel.com/casperbekaerts-projects/marge-team9/analytics). De productie-instelling `NEXT_PUBLIC_ANALYTICS=vercel` schakelt [SiteAnalytics](../../src/components/marge/SiteAnalytics.tsx) in. De functie `beforeSend` verwijdert de zoekparameters en het fragment uit het pagina-adres.
 
-Vraag: vinden studenten de methodes en de afspraakpagina, en op welke apparaten bekijken ze die? Geen analytics geeft de meeste eenvoud maar geen gebruikssignaal. Vercel sluit aan bij de hosting en werkt zonder trackingcookies. Een zelfgehoste Matomo vraagt extra beheer buiten de scope.
+Op 19 december doorliepen we in Chrome de route van de gefilterde methodes via **Maak je weekplanning** naar de planner. Het dashboard over de laatste 24 uur toonde onder meer `/methodes`, `/planning` en `/afspraak`, met bezoeken vanaf desktop en mobiel. De telling bevat ook technische tests. We konden de drie stappen van deze specifieke sessie niet afzonderlijk toeschrijven.
 
-`NEXT_PUBLIC_ANALYTICS=vercel` staat in .env.production. `SiteAnalytics` verwijdert queryparameters en fragments vóór verzending, zodat zoektermen niet meegaan. Tokens staan nooit in URL’s. Afspraken tellen we desgewenst in onze eigen CMS; geen namen, koppelcodes of persoonlijke toegangscodes naar analytics. Een bezoek aan /afspraak bewijst geen afgeronde transactie.
+In een rechtstreekse test van de functie werd `/methodes?q=mindmap#proef` gereduceerd tot `/methodes`. De combinatie van fase en soort verdween ook, net als het fragment van `/planning#weekplanner`. Het geladen meetscript slaat geautomatiseerde browsers over. Er was in de automatische proef dus geen uitgaand meetverzoek om te inspecteren. [R10](../requirements.md) blijft open tot die inspectie in een gewone browser lukt.
 
 ## Why
 
-Paginabezoeken zijn voldoende voor de huidige leervraag en vereisen geen eigen analyticsserver.
+Het bezoek aan de drie paden helpt bepalen welke pagina’s aandacht verdienen. Alleen de afspraakstatus in het CMS laat zien of iemand een gesprek heeft bevestigd. Voor het vinden van een methode zonder hulp blijft observatie nodig.
 
 ## Consequences
 
-Hobby heeft volgens de geraadpleegde documentatie 50.000 events per maand gedeeld over projecten, één maand bewaartermijn en geen custom events. We upgraden niet automatisch. Bij het bereiken van de limiet of wijziging van het doel heroverwegen we de keuze. De privacytekst vermeldt de externe verwerking.
+De huidige meting gebruikt het bestaande Hobby-plan. We kopen geen extra gebeurtenissen of langere bewaartijd. Bij een andere provider moeten we opnieuw nagaan welke gegevens vertrekken. Bij stopzetting schakelt de beheerder de teller in Vercel uit, verwijdert de ontwikkelaar de instelling en de component en past het team de privacytekst aan.
 
 ## Facts read on
 
-Bronnen, gelezen 24 november 2026: [Vercel Analytics limits](https://vercel.com/docs/analytics/limits-and-pricing), [Privacy](https://vercel.com/docs/analytics/privacy-policy), [beforeSend](https://vercel.com/docs/analytics/redacting-sensitive-data).
+Op 24 november 2026 geraadpleegd voor de oorspronkelijke keuze: [limieten en prijs](https://vercel.com/docs/analytics/limits-and-pricing), [privacy](https://vercel.com/docs/analytics/privacy-policy) en [gevoelige URL-gegevens verwijderen](https://vercel.com/docs/analytics/redacting-sensitive-data). Op 19 december is het projectdashboard gecontroleerd.
 
 ## Review when
 
-Bij gewijzigde plannen, bereiken van limieten of behoefte aan conversiemeting. Dashboardcontrole wordt in D6 vastgelegd; nog geen echte gebruikersconclusies.
+Herbekijk de keuze als de kost verandert, het meetvolume de limiet bereikt, een zoekterm in een verzoek opduikt of we afgeronde taken moeten meten.

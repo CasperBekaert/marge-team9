@@ -1,8 +1,8 @@
 # D6 · Testverslag en testscript
 
-Written by: Casper en Gilles, aangevuld met hulp van Claude (AI) · bijgewerkt op 19 december 2026
+Written by: Casper en Gilles, met hulp van Claude en Codex (AI) · bijgewerkt op 19 december 2026
 
-**Stand.** Op 3 december 2026 bevroeg Gilles een eerste gebruiker (ronde 1). Op 19 december 2026 voerde een tweede persoon de hoofdtaak zelf en zonder hulp uit (ronde 2). De hertest na de wijzigingen moet nog gebeuren. De technische controles zijn door AI-tools uitgevoerd en vervangen geen gebruikerstest. Er zijn geen citaten, tijden of scores verzonnen.
+**Stand.** Op 3 december 2026 bevroeg Gilles een eerste gebruiker (ronde 1). Op 19 december 2026 voerde een tweede persoon de hoofdtaak zelf en zonder hulp uit (ronde 2). Na de wijzigingen voerde Codex technische hertests uit. De hertest met een persoon buiten het team blijft open. De technische controles zijn door AI-tools uitgevoerd en vervangen geen gebruikerstest. Er zijn geen citaten, tijden of scores verzonnen.
 
 ## What was tested, and how
 
@@ -12,9 +12,9 @@ Written by: Casper en Gilles, aangevuld met hulp van Claude (AI) · bijgewerkt o
 
 **De hoofdtaak, woord voor woord, voor de hertest:** "Je hebt moeite met plannen. Zoek op deze site een methode die je zelf kan doen om je week te plannen, en begin eraan." De taak is geslaagd als de persoon zonder hulp op de weekplanner uitkomt.
 
-**Technische controles.** 24 november 2026: tests, opmaak en toegankelijkheid. 19 december 2026: beide taken op de live site met verzonnen gegevens, en beide taken met alleen het toetsenbord op 390 en 1100 px. Die laatste controle gebeurde op een lokale kopie van de site.
+**Technische controles.** 24 november 2026: tests, opmaak en toegankelijkheid. 19 december 2026: beide taken op de live site met verzonnen gegevens, en beide taken met alleen het toetsenbord op 390 en 1100 px. Die eerdere toetsenbordcontrole gebeurde lokaal. Na publicatie zijn beide taken ook op de live site met alleen het toetsenbord doorlopen.
 
-Volgens de cursuspagina evalueert Team 6 onze site. Die evaluatie is nog niet in dit verslag verwerkt.
+Volgens de cursuspagina evalueert Team 6 onze site. Wij evalueren Team 21. Ontvangen feedback is nog niet in dit verslag verwerkt.
 
 ## What we saw
 
@@ -44,69 +44,55 @@ De hoofdtaak lukte zonder hulp. Dit zijn zijn opmerkingen.
 |---|---|---|---|
 | T1 | Beide taken lukken met alleen het toetsenbord, en de focus is altijd zichtbaar. In het rooster op `/afspraak` zijn wel ongeveer 100 tabs nodig van een halfuur om 15 uur terug naar de knop Bewaar beschikbaarheid. | Voor wie geen muis gebruikt, is het rooster te lang. | Hoe iemand die dagelijks met een toetsenbord werkt dit ervaart. |
 | T2 | Zonder verbinding op Bewaar beschikbaarheid klikken geeft de Engelse melding "Failed to fetch". Het gekozen halfuur blijft wel staan. Getest op een lokale kopie. | Een gebruiker begrijpt niet wat er misging en of er iets bewaard is. | Hoe vaak dit voorkomt. |
-
-### Tijdens het bouwen
-
-Tijdens implementatie gevonden en hersteld: JSX-fout in lokale planner, nullable transactie-ID, behoud verzoek-ID bij netwerkherhaling, aangepaste oude tests die nog fietsherstelinhoud verwachtten. De eerste CI-run had 426 geslaagde tests en drie browserfouten: één mobiele kalenderoverloop en twee te brede testselectors. De kalender krijgt begrensde kolommen en afbreekbare labels; selectors richten zich op de specifieke foutmelding. Een fixture verwacht losse collectie-imports; de configuratie volgt die afspraak. Seedtests ruimen hun testbeheerder na afloop op. Na de Payload-update bleek de oude testopruiming een al vrijgegeven databaseverbinding nogmaals vrij te geven. Die workaround is verwijderd; de starter-fixture gebruikt expliciet zijn eigen transactieconfiguratie. Geen test is uitgezet om deze fouten te verbergen.
+| T3 | De locatietekst vermeldt De Krook. De kaart toont een speld aan de Kouter. De externe link gebruikt dezelfde coördinaten. | De gebruiker kan op de verkeerde plaats uitkomen. | Welke ingang het team precies wil aangeven. Zie [D5b](decisions/integration.md). |
+| T4 | De drie fasepagina’s hebben elk een eigen hoofdtitel, maar dezelfde tabtitel ‘Marge’. | Meerdere geopende fases zijn moeilijk te onderscheiden. | Of gebruikers meerdere fases tegelijk openen. |
 
 ## What we changed, and the retest
 
-| # | Opgelost? | Waarom, en wat er veranderde |
+Op **19 december 2026** controleerde Codex de gepubliceerde [versie 702c2f5](https://github.com/CasperBekaert/marge-team9/commit/702c2f5af35531d3f562b5057a20fbe560c6eedf). De feedback uit de eerste twee rondes gaf aanleiding tot de aanpassingen aan het rooster, de uitleg en de planners. De resultaten hieronder zijn technische observaties.
+
+| Bevinding | Besluit en wijziging | Resultaat en beperking |
 |---|---|---|
-| B3 | klaar, nog niet live | Gekozen als belangrijkste verbetering. De weekplanner leest nu een kalenderbestand van je lesrooster en zet de lessen van één week in je planning (pull request #6, nog te mergen). |
-| B1, E1 | klaar, nog niet live | De startpagina toont een video van 58 seconden met ondertitels, in plaats van het audiofragment (pull request #7, nog te mergen). |
-| E2 | klaar, nog niet live | Elke planner drukt alleen zichzelf af; de week past op één A4 (pull request #8, nog te mergen). |
-| E3 | klaar, nog niet live | Verwijderd (pull request #8). |
-| E4 | klaar, nog niet live | Je voegt een vak toe en daarna hoofdstukken bij dat vak. Bestaande lijsten worden per vak gegroepeerd (pull request #8). |
-| E5 | klaar, nog niet live | De week toont altijd alle halfuren van 0:00 tot en met 23:30. Een klik op een leeg halfuur vult dag en tijd in (pull request #8). |
-| B2 | niet opgelost | We willen eerst weten of beelden helpen om te kiezen. Vraag in de volgende test. |
-| T1 | niet opgelost | De taak lukt, maar kost te veel stappen. Een tweede knop onder het rooster of bediening met pijltjes is de volgende stap. |
-| T2 | niet opgelost | Te verbeteren vóór de finale hand-in. |
+| B3 | Opgelost voor bestandsimport via [#6](https://github.com/CasperBekaert/marge-team9/pull/6). De gebruiker kiest één week uit een .ics-bestand. | Lokaal een ongeldig bestand geweigerd, één les toegevoegd, een overlap overgeslagen en de les na herladen teruggevonden. Een origineel TimeEdit-bestand blijft te testen. Er is geen synchronisatie. |
+| B1 en E1 | [#7](https://github.com/CasperBekaert/marge-team9/pull/7) vervangt de audio door video. | Live gecontroleerd dat de film stilstaat bij het openen, afspeelt op verzoek en een transcript en Nederlandse ondertitels heeft. Rond seconde 48 toont de opname nog de oude speler volgens de maker. |
+| E2 en E3 | [#8](https://github.com/CasperBekaert/marge-team9/pull/8) drukt één planner af en schrapt de extra papiersectie. | In Chrome vier aparte afdrukken gemaakt met de live opmaak. Bij lege planners pasten week, deadlines en leerstof elk op één A4. De blokplanner gebruikte twee pagina’s. |
+| E4 en E5 | [#8](https://github.com/CasperBekaert/marge-team9/pull/8) groepeert hoofdstukken per vak en toont alle halve uren. | Lokaal bleven oude hoofdstukken na omzetting en herladen bewaard. Live 336 vakjes geteld. Dinsdag 23.30 uur selecteren vulde de eindtijd 00.00 uur in. |
+| B2 | Uitgesteld. De vraag naar meer afbeeldingen zegt nog niet welke beelden helpen. | Vraag bij de hertest waar een illustratie het kiezen gemakkelijker had gemaakt. |
+| T1 | Open. Het rooster is bedienbaar, maar de afstand hangt af van tijd en weekdag. | Bij de proef op zaterdag waren vanaf zondag 15.00 uur 16 keer Shift+Tab nodig om te bewaren. Eerdere proef met meer actieve dagen telde ongeveer 100 stappen. Test een kortere route. |
+| T2 | Open. Bij een netwerkfout toont het formulier de technische melding van de browser. | Lokaal offline opnieuw ‘Failed to fetch’ gezien. Na herstel van de verbinding lukte bewaren met de bestaande keuze. Geef aan dat de keuze nog niet bewaard is en probeer opnieuw. |
+| T3 | Open. De markering en de kaartlink moeten samen worden aangepast. | De kaart laadde na een klik. Het beeld en het geschreven adres komen niet overeen. Controleer beide links na aanpassing. |
+| T4 | Open. Geef elke fase een onderscheidende tabtitel. | De inhoud en de hoofdtitels zijn wel verschillend. |
 
-**Hertest:** gepland vóór de finale hand-in, zodra de wijzigingen live staan. Iemand voert dezelfde hoofdtaak opnieuw uit, drukt zijn week af en maakt een leerstoflijst.
-
-### Technische hertest van 24 november 2026
-
-Hertest op commit `e669b3582d4a1999abca3fcac1da74560c3a3c53`: alle 54 testbestanden geslaagd, 446 tests geslaagd en 7 niet-toepasselijke warm-up/example-tests overgeslagen. Alle 48 browserchecks op 390px en 1100px geslaagd, inclusief axe zonder ernstige of kritieke meldingen, toetsenbord, filters zonder JavaScript, tweerollenflow en lokale planner. Migraties, gegenereerde types, AI-note en voorbeeldinhoudcontrole zijn eveneens groen. [CI-bewijs](https://github.com/CasperBekaert/marge-team9/actions/runs/45396809191).
+Ook gecontroleerd op 19 december: [#4](https://github.com/CasperBekaert/marge-team9/pull/4) geeft bij een leeg zoekresultaat een uitweg. Met ‘xyzxyz’ binnen Examens verdwenen de resultaten. Met behoud van die fase verschenen weer zeven methodes. Na [#5](https://github.com/CasperBekaert/marge-team9/pull/5) gaf `/clinics` een 404.
 
 ## The release check
 
-Nog niet uitgevoerd in deze ronde: de releasecheck komt vóór de finale hand-in. Hieronder staat de technische controle van 24 november 2026.
+- **Omgeving.** 19 december 2026, [live site](https://marge-team9.vercel.app/), productiecommit `702c2f5` op Vercel. Geautomatiseerde Chrome-sessies op macOS met breedtes 390 en 1100 px, toetsenbord en verzonnen gegevens. De smalle weergave is een browservenster op de laptop.
+- **Resultaat.** Beide taken lukten op beide breedtes. De focus was zichtbaar op de gebruikte bedieningselementen. Geen horizontale paginaoverloop op de 24 gecontroleerde adressen. De kaart wijst naar de verkeerde plek. De verbindingstest en de toetsenbordroute vragen opvolging.
+- **Besluit.** Laat de oefenversie bereikbaar. Corrigeer de locatie vóór de finale beoordeling. Herhaal de twee taken na de correcties en noteer de productiecommit van de uiteindelijke versie.
 
-Publieke URL: https://marge-team9.vercel.app. Technische releasecontrole op 24 november 2026:
+### Technisch bewijs
 
-- De 3 fases en 13 methodes staan in Postgres; de course-check herkent de echte M:N-relatie.
-- Op productie een eigen voorbeeldgroep gemaakt, beschikbaarheid bewaard, voorstel gedaan en als andere rol bevestigd. Na herladen blijft de bevestiging staan.
-- Het testrecord met `T09-7LPS` wordt door `/api/course-check?include=team&code=T09-7LPS` gevonden: `appointments`, status `ok`, record-id `1`. Dit is uitsluitend een technische test.
-- Beheerlogin werkt. Anonieme REST-toegang tot participants, appointments en mentorGroups geeft 403.
-- OpenStreetMap laadt na klik en toont de kaart en attributie.
-- De Nederlandse ElevenLabs-intro speelt, pauzeert en duurt 54,6 seconden. Focusruis start en stopt op verzoek. Geen autoplay.
-- Op de bijgewerkte preview is de homepage op 390px exact 390px breed; de kalenderoverloop is hersteld.
-- Bij de aanvullende controle op 24 november bleek Web Analytics nog niet actief. Het gratis Hobby-plan is daarna in het Vercel-dashboard ingeschakeld en de actieve lege teller is gecontroleerd. Daarna gaf Vercels analytics-API voor /methodes op 24 november 2026 één bezoeker en één pageview terug. Dit is de technische test, geen bewijs van echt gebruik.
+| Controle | Wat werd waargenomen |
+|---|---|
+| Informatieve taak | Via het toetsenbord van het menu naar Plannen en Zelf doen, vijf resultaten, **Maak je weekplanning**, werkblad, testblok bewaren en herladen. De planner weigerde een overlap. |
+| Transactionele taak | In een eigen voorbeeldgroep een halfuur gekozen, bewaard en voorgesteld. In de mentorrol bevestigd, in de menteerol opnieuw geopend en na herladen teruggevonden. Twee aparte browserprofielen konden met dezelfde persoonlijke code hetzelfde gesprek openen. De agenda-export bevatte het juiste startuur. Na het bekijken van de kaart slaagde een afzonderlijke lokale kliktest voor annuleren niet binnen 12 seconden. De standaardtest en de drie live annuleringen slaagden. Controleer de combinatie van kaart en annuleerknop bij de hertest. Alle drie aangemaakte proefafspraken zijn na de controles geannuleerd. De voorbeeldgroepen en hun testgeschiedenis blijven in de database. |
+| Beschikbaarheid | Herhaling met hetzelfde verzoeknummer leverde één afspraak op. Een tweede voorstel voor hetzelfde bezette halfuur werd geweigerd. |
+| Inhoud | Alle 24 publieke adressen uit de interne navigatie gaven HTTP 200, met taalcode nl, één hoofdtitel en de teamcode. Alle 22 koppelingen tussen methodes en fases waren wederkerig. Een onbekend adres gaf 404. |
+| Technische teamroute | De openbare route `/api/course-check` herkende vijf eigen collecties, drie fases, dertien methodes en de koppeling. De status voor `appointments` was `ok`. Een geannuleerd testrecord kan nog als recentste record voorkomen. Dit resultaat zegt niets over de originele GitHub-template of de officiële indiening. |
+| CMS en herstel | Op de lokale productiebuild in Payload de samenvatting van **Maak je weekplanning** gewijzigd, op `/methodes` gecontroleerd en hersteld. Ook de API-test slaagde. Een lokale Postgres-kopie is naar een tweede database teruggezet. De aantallen bij de controle waren gelijk (13 methodes, 3 fases, 2 testafspraken). |
+| Meting en kaart | Zie [D5a](decisions/analytics.md) en [D5b](decisions/integration.md). De geautomatiseerde browser stuurde geen pageview. De kaarttest zocht eerst naar een element van een oudere kaartweergave. Bij de herhaling waren de bronvermelding en kaart zichtbaar. De positie bleef fout. |
 
-De eindpublicatie volgt via de gecontroleerde PR naar main; de laatste main-run en Vercel-deployment tonen de exacte releasecommit. Deze websitepublicatie is geen opdrachtindiening.
+[GitHub-controles voor deze versie](https://github.com/CasperBekaert/marge-team9/actions/runs/50515351318) zijn lokaal herhaald op Node 22.23.5 en PostgreSQL 16.15. Lint, typecontrole, gegenereerde types, acht migraties, voorbeeldinhoud, build en controle op ontbrekende migraties slaagden. Vitest telde 463 geslaagde tests en 7 overgeslagen tests in 57 bestanden. Alle 60 standaardbrowsercontroles slaagden. Axe vond op de tien onderzochte pagina’s bij beide breedtes geen ernstige of kritieke fouten. De aanvullende tests op de live site staan los van die zestig controles.
 
-### Aanvullende blokplannercontrole
-
-Het oorspronkelijke Claude-prototype is in Chrome vergeleken: vakken en examendata invullen, daarna kalenderdagen inkleuren. De lijst is vervangen door die werkwijze, met drie zichtbare maanden, studeren/herhalen/rust/wissen, vaste examendagen, vakken wijzigen, één stap ongedaan maken, lijstweergave en CSV. Oude lokale lijstgegevens migreren met behoud van alle records en de oude opslagsleutel.
-
-Lokale controles: lint, types en drie gerichte tests geslaagd (schrikkeljaren/jaargrens; oude planning inclusief meerdere examens; kleuren, wissen en examendagbescherming). In Chrome vak ingevoerd, studie/herhaling/rust gekleurd, toetsenbordactivatie, undo en herladen gecontroleerd. De volledige CI controleert ook de kalenderflow op 390 en 1100 px. Dit zijn technische agentcontroles, geen menselijke gebruikerstest.
+De [eerdere technische notities](https://github.com/CasperBekaert/marge-team9/blob/702c2f5af35531d3f562b5057a20fbe560c6eedf/docs/test-report.md) bewaren de controles en herstellingen uit november.
 
 ## Not tested yet
 
-**Wat er nu mis kan gaan:** één persoon vond zonder hulp een methode, maar dat zegt nog niet dat anderen dat ook kunnen. Nog door geen gebruiker getest: een mentorgesprek plannen (taak 2). Ook niet getest: een schermlezer, de nieuwe planners op een echte telefoon en een echt TimeEdit-bestand.
+**Hertest met een deelnemer.** Vraag een eerstejaarsstudent buiten het team om de hoofdtaak bovenaan dit verslag te herhalen met de gewijzigde versie. Vraag toestemming voor anonieme notities. Laat de deelnemer zonder uitleg beginnen. Laat daarna een week afdrukken, een vak met twee hoofdstukken toevoegen en in een eigen voorbeeldgroep een afspraak voorstellen en bevestigen. Gebruik verzonnen gegevens. Noteer per taak de datum, het toestel, de browser, wat er gebeurde, welke hulp nodig was en wat er daarna veranderde.
 
-### Menselijke test: nog uit te voeren
+Open bij de technische controle blijven een tweede fysiek toestel, een schermlezer, een echte TimeEdit-export, afdrukken in Safari, een wijziging via het live CMS en controle van de uitgaande analyticsaanvraag in een normale browser. Het herstel van de live database is niet beproefd. Zie [D2](requirements.md) en [D7](handover.md) voor de opvolging.
 
-Vraag een eerstejaarsstudent die niet meebouwde. Gebruik alleen verzonnen gegevens. Leg uit dat de website getest wordt, niet de persoon. Vraag toestemming om korte anonieme observaties te noteren; geen naam of opname nodig.
+### Controle van afhankelijkheden
 
-1. Je hebt moeite met plannen. Zoek via Studiemethodes een zelf-doenmethode voor planning, open de uitleg en begin het werkblad. Vraag de persoon hardop te denken. Niet voordoen.
-2. Je wil een mentorgesprek plannen. Open een eigen voorbeeldgroep, vind een passend halfuur, sla het op, stel een gesprek voor en bekijk als mentor hoe bevestigen werkt. Controleer daarna de bevestiging bij de mentee.
-3. Herhaal een belangrijke stap op een telefoon. Vraag hoe duidelijk het verschil is tussen lokaal bewaard werk en gedeelde afspraken, en tussen voorgesteld en bevestigd.
-
-Noteer per taak: datum, toestel, zonder hulp gelukt/gelukt met hulp/niet gelukt, concrete aarzeling of fout, ernst, voorstel, verantwoordelijke, hertest. Meet tijd alleen als je die echt bijhoudt. Beschrijf na afloop minimaal één echte bevinding en de verandering die eruit volgt. Laat de deelnemer de luisterfunctie alleen testen als die dat wil.
-
-### Afhankelijkheden
-
-Next is bijgewerkt naar 16.4.6, Payload naar 3.94.1, sharp naar 0.35.5 en de Node-minimumversie naar 22.23.5. Happy DOM is overal vastgezet op 21.0.4. De audit na deze updates telt geen hoge of kritieke meldingen. Vijf middelzware meldingen blijven in de esbuild-keten van de migratietool drizzle-kit; npm geeft geen beschikbare upstreamreparatie. De betreffende ontwikkelserver wordt niet openbaar gestart. Houd deze afhankelijkheid bij toekomstige updates in het oog.
-
+Op 19 december rapporteerde `npm audit` voor het vastgelegde pakketbestand 9 meldingen (1 kritiek, 1 hoog, 6 middelzwaar en 1 laag). Zonder ontwikkelpakketten bleven er 7 (1 kritiek, 1 hoog en 5 middelzwaar). De belangrijkste zijn [cross-spawn 7.0.6 op Windows](https://github.com/advisories/GHSA-ghv9-86vm-4v8m) en [ws 8.22.0](https://github.com/advisories/GHSA-37g9-w4hg-h9qr). De audit beoordeelt pakketversies. Of een kwetsbare functie op deze site bereikbaar is, is hiermee niet vastgesteld. Het team moet een gerichte update apart testen. Deze documentatieronde veranderde geen pakketten.

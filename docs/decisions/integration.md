@@ -1,29 +1,37 @@
-# D5b · Externe integratie
+# D5b · De voorbeeldlocatie op de kaart
+
+Written by: Casper, technisch bijgewerkt met Codex (AI) op 19 december 2026.
 
 ## The question
 
-Hoe tonen we de gekozen voorbeeldlocatie zonder automatische kaarttracking?
+Hoe vindt een student de voorbeeldlocatie van een bevestigd gesprek zonder bij elk bezoek al kaartgegevens op te vragen?
 
 ## Options considered
 
-alleen een adres (weinig externe afhankelijkheid, minder ruimtelijke context), OpenStreetMap-embed (geen API-sleutel, duidelijke bronvermelding) of Google Maps (grotere account- en privacyafhankelijkheid). Gekozen: OpenStreetMap met click-to-load. Pas na `Toon kaart` laadt het iframe. De tekstuele locatie en een externe route/link blijven beschikbaar als de kaart niet laadt.
+- Een adres in tekst kost weinig onderhoud en werkt zonder externe dienst. De gebruiker moet zelf een route zoeken.
+- Een kaart van OpenStreetMap kan op verzoek laden en vergt in deze uitvoering geen eigen sleutel. De externe dienst krijgt bij het openen een verzoek en de bron moet zichtbaar blijven.
+- Google Maps is herkenbaar voor veel gebruikers. Een extra aanbieder vraagt opnieuw onderzoek naar instellingen, kosten en gegevensverwerking.
 
 ## The decision
 
-OpenStreetMap met click-to-load, een tekstlocatie en zichtbare attributie.
+Op 24 november kozen we een tekstueel adres met een optionele OpenStreetMap-kaart. [MentorPlanner](../../src/components/marge/MentorPlanner.tsx) toont die keuze bij een bevestigd gesprek in de bibliotheek. [MapEmbed](../../src/components/marge/StudyTools.tsx) bevat de kaart, de bron en een aparte link.
+
+Op 19 december stond bij een bevestigde testafspraak eerst alleen het adres met de kaartknop. Na activering verschenen de kaart en de bronvermelding. De eerste technische controle zocht naar een kaartonderdeel dat niet meer aanwezig was. De herhaling controleerde de zichtbare bron en het kaartbeeld zelf.
+
+**Locatiefout T3.** Het adres is De Krook, Miriam Makebaplein 1 in Gent. De [huidige markering](https://www.openstreetmap.org/?mlat=51.0503&mlon=3.7254#map=17/51.0503/3.7254) staat op de Kouter. Ook de aparte link gebruikt dat punt. Controleer de ingang aan het Makebaplein en pas de kaart en de link samen aan. Herhaal de proef op beide schermbreedtes. Tot dan blijft R9 open.
 
 ## Why
 
-Geen API-sleutel of betaalde kaartdienst nodig; kaart pas na bewuste klik.
+Een student kan het adres lezen als de kaart traag laadt of geblokkeerd wordt. De technische proef toont ook waarom we de markering met de ingang moeten vergelijken.
 
 ## Consequences
 
-De browser verstuurt bij het laden het IP-adres en technische requestgegevens aan de kaartprovider, geen koppelcode of afspraaknaam. Geen geolocatie-permissie, trackingpixel of automatisch opgehaalde gebruikerslocatie. Behoud de zichtbare OpenStreetMap-attributie. De Krook is een voorbeeld, geen partner en geen gereserveerde ruimte.
+De huidige uitvoering vraagt geen betaald abonnement. Bij het laden krijgt de kaartdienst technische gegevens zoals een IP-adres. Het kaartadres bevat geen naam, groepscode of afspraaknummer. De beheerder controleert bij elke locatiewijziging de tekst, markering en externe link. Bij stopzetting kan de ontwikkelaar de knop en de kaart weghalen en het adres laten staan. Marge reserveert geen lokaal.
 
 ## Facts read on
 
-Bronnen, gelezen 24 november 2026: [OpenStreetMap export](https://www.openstreetmap.org/export), [Copyright en attributie](https://www.openstreetmap.org/copyright), [Tile usage policy](https://operations.osmfoundation.org/policies/tiles/).
+Op 24 november 2026 geraadpleegd: [OpenStreetMap-export](https://www.openstreetmap.org/export), [bronvermelding](https://www.openstreetmap.org/copyright) en [gebruiksbeleid](https://operations.osmfoundation.org/policies/tiles/). Op 19 december 2026 vergeleken met [De Krook bij UGent](https://humanitiesacademie.ugent.be/locaties/de-krook).
 
 ## Review when
 
-Bij een echte lancering, meer verkeer of gewijzigde voorwaarden. Audio wordt lokaal gehost, zonder ElevenLabs-aanroep vanuit de site.
+Nu, wegens de afwijking in de markering. Herhaal de controle bij andere locaties, aangepaste voorwaarden of veel meer kaartverkeer.

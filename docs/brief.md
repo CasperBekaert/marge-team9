@@ -1,12 +1,14 @@
 # D1 · Projectbrief
 
-Written by: Gilles, met hulp van Claude (AI) · bijgewerkt op 19 december 2026
+Written by: Gilles, met hulp van Claude en een technische aanvulling door Codex in opdracht van Casper · bijgewerkt op 19 december 2026
 
 ## What the site is for
 
 Marge helpt eerstejaarsstudenten om overzicht te krijgen in een volle studieweek, zodat mentoren hun gesprekken kunnen gebruiken voor echte vragen in plaats van voor praktisch heen-en-weer.
 
 Marge is een fictieve dienst: een zelfstandig studieproject van Team 9, geen officiële dienst van een universiteit. De site biedt korte studiemethodes, planners en een manier om samen een mentorgesprek vast te leggen. De inhoud bouwt voort op het Claude-prototype over coaching en diversiteit dat Ziel aanleverde.
+
+Sinds 19 december kan een student met een kalenderbestand één lesweek overnemen. Het bestand blijft op het toestel. Wie een andere week wil toevoegen, kiest die zelf. Marge houdt geen verbinding met TimeEdit. De video op de startpagina toont hoe je begint. De gesproken tekst is ook leesbaar.
 
 ## Its users
 

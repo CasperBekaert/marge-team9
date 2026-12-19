@@ -1,6 +1,6 @@
 # D4 · Ontwerpverantwoording
 
-Written by: Casper, aangevuld met hulp van Claude (AI) · bijgewerkt op 19 december 2026
+Written by: Casper, met hulp van Claude en Codex (AI) · bijgewerkt op 19 december 2026
 
 ## Sketches
 
@@ -47,10 +47,14 @@ Ter inspiratie bekeken op 24 november 2026: [Siteinspire Education](https://www.
 |---|---|---|
 | Menu | onder **Menu**; de knop Plan een gesprek blijft zichtbaar | alle links naast elkaar |
 | Startpagina | tekst boven, weekvoorbeeld eronder | twee kolommen |
-| Weekplanner | dagen in twee kolommen | zeven dagen naast elkaar |
+| Weekplanner | zeven dagen in een horizontaal verschuifbaar rooster | zeven dagen naast elkaar |
 | Rooster op `/afspraak` | schuift opzij binnen zijn eigen kader | alle zeven dagen in beeld |
 
-Op 19 december 2026 gemeten op de live site: geen enkele pagina uit de sitemap schuift op 390 px als geheel opzij.
+Op 19 december 2026 pasten alle 24 publieke adressen op 390 en 1100 px zonder dat de hele pagina opzij schoof. Binnen het rooster mag je wel opzij schuiven.
+
+De gebruiker van 19 december wilde meteen zien waar nog tijd vrij was (D6, E5). Daarom begint de week met 48 halve uren per dag. Wie klikt kiest meteen de dag en het uur. Wie het toetsenbord gebruikt, kan dezelfde gegevens in het formulier invullen zonder door 336 vakjes te gaan. Alle uren tonen maakt de pagina langer. Een hertest op een fysieke telefoon moet uitwijzen hoe vlot je je dag terugvindt.
+
+Bij het afdrukken verdwijnen de andere planners en de navigatie (E2). De leerstoflijst groepeert hoofdstukken per vak zodat je de vaknaam één keer invoert (E4). De video met ondertitels en tekst vervangt de gesproken intro op vraag van beide deelnemers (B1 en E1).
 
 ## The principles we applied
 
@@ -58,7 +62,7 @@ Op 19 december 2026 gemeten op de live site: geen enkele pagina uit de sitemap s
 2. **Fouten voorkomen** (Nielsen). Je kiest een halfuur uit een lijst met momenten waarop jullie allebei vrij zijn. Een bezet moment staat er niet in. Waar: `/afspraak`, Stel een gesprek voor.
 3. **Herkennen in plaats van onthouden** (Nielsen). De fases zijn situaties die een student herkent. De gekozen filters blijven staan en zitten in het adres, zodat de terugknop werkt. Waar: `/methodes`.
 4. **Duidelijke signalen** (affordances en signifiers). Knoppen zeggen wat er gebeurt: "Toon methodes", "Stuur voorstel". Kleur is nooit het enige signaal: een gekozen halfuur kleurt groen en zegt ook "Vrij". Waar: het rooster op `/afspraak`.
-5. **Controle bij de gebruiker** (Nielsen). Geluid en de kaart starten pas als je erop klikt, en een gesprek kan je annuleren. Waar: `/` en `/afspraak`.
+5. **Controle bij de gebruiker** (Nielsen). De video en de kaart starten pas als je erop klikt, en een gesprek kan je annuleren. Waar: `/` en `/afspraak`.
 
 ## Forms and feedback
 
@@ -88,7 +92,7 @@ Op 19 december 2026 gemeten op de live site: geen enkele pagina uit de sitemap s
 
 ### Studiemethodes filteren (`/methodes`)
 
-Dit formulier bewaart niets, dus vol, herhaald en bewaard bestaan hier niet. Leeg toont het alle 13 methodes. Zonder resultaat staat er "Geen methode gevonden." met de raad om een ander zoekwoord te proberen. Het werkt ook zonder JavaScript.
+Dit formulier bewaart niets, dus vol, herhaald en bewaard bestaan hier niet. Leeg toont het alle 13 methodes. Zonder resultaat staat er "Geen methode gevonden." met het zoekwoord of uitleg over de combinatie van filters. Je kunt je fase behouden of alles wissen. Het werkt ook zonder JavaScript.
 
 ### Een blok in de weekplanner (`/planning`)
 
@@ -96,7 +100,7 @@ Dit bewaart in de browser, zonder verzoek. Bezig en herhaald bestaan hier dus ni
 
 | Toestand | Wat de gebruiker ziet |
 |---|---|
-| Leeg | Dag, begin, einde en omschrijving, met een voorbeeld. Een lege dag zegt "Nog ruimte." |
+| Leeg | Dag, begin, einde en omschrijving, met een voorbeeld. Het lege rooster toont 00.00 tot en met 23.30 uur. |
 | Ongeldig | "Het einduur moet later zijn dan het beginuur." |
 | Vol | "Dit blok overlapt met een ander blok. Kies een vrij tijdstip of pas dat blok aan." |
 | Mislukt | "Bewaren op dit toestel lukt niet. Download je werk voordat je deze pagina sluit." |

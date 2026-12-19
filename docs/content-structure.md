@@ -1,6 +1,6 @@
 # D3 · Inhoud en structuur
 
-Written by: Casper en Gilles, aangevuld met hulp van Claude (AI) · bijgewerkt op 19 december 2026
+Written by: Casper en Gilles, met hulp van Claude en Codex (AI) · bijgewerkt op 19 december 2026
 
 ## Content inventory
 
@@ -11,6 +11,8 @@ De rollen staan in D0. "Geschreven" betekent dat de tekst op de site staat. Nog 
 | Welke aanpak past bij waar ik nu sta? | 13 studiemethodes: titel, samenvatting, uitleg, soort, starttijd | Prototype van Ziel over coaching en diversiteit | Informational task (Gilles), in `/admin` | `/methodes`, `/methodes/[slug]` | geschreven |
 | In welke fase zit ik? | 3 fases: Plannen, Lessen bijhouden, Examens | Prototype van Ziel | Informational task (Gilles), in `/admin` | `/fases/[slug]`, filter op `/methodes` | geschreven |
 | Hoe begin ik aan mijn week, lessen of examens? | Uitleg en planners per fase | Prototype van Ziel | Informational task (Gilles), via een pull request | `/planning`, `/lessen`, `/examens` | geschreven |
+| Hoe werkt Marge? | Uitlegvideo van 58 seconden met ondertitels en uitklapbare tekst | Gilles, met Claude en een synthetische stem van ElevenLabs | Informational task (Gilles), via een pull request | `/`, bestanden in `public/video` | live |
+| Hoe krijg ik mijn lessen in de weekplanning? | Kalenderbestand kiezen, week kiezen en de passende lessen toevoegen | De student kiest zelf een .ics-bestand | Content model and data (Casper), voor de importcode | `/planning#weekplanner` | live |
 | Werkt mijn manier van studeren? | Quiz met 6 stellingen, elk met een link naar onderzoek | De studies waar elke stelling naar linkt | Research and testing (Gilles), via een pull request | `/` | geschreven |
 | Wanneer kunnen mijn mentor en ik allebei? | Vrije halfuren, voorstellen en gesprekken | De gebruikers zelf, met verzonnen gegevens | Niemand: gebruikers vullen dit in. De beheerder (Casper) wist oude testgroepen. | `/afspraak` | werkt |
 | Waar spreken we af? | Adres van een voorbeeldlocatie en een kaart | OpenStreetMap | Transactional task (Anna) | `/afspraak`, na bevestiging | geschreven |
@@ -58,7 +60,7 @@ erDiagram
   }
 ```
 
-Vijf collecties over ons eigen onderwerp. De cursuscheck op de live site telde ze op 19 december 2026.
+Vijf collecties over ons eigen onderwerp. De openbare technische route `/api/course-check` telde ze op 19 december 2026. De 13 methodes en 3 fases leverden 22 unieke koppelingen op. Elke koppeling was in beide richtingen te volgen.
 
 **De many-to-many: methodes en fases.** Een methode past bij meerdere fases, en een fase heeft meerdere methodes. De link wordt één keer bewaard, in `studyMethods.phases`. `studyPhases.methods` leest ze terug. Je ziet ze langs twee kanten:
 
@@ -67,7 +69,7 @@ Vijf collecties over ons eigen onderwerp. De cursuscheck op de live site telde z
 
 **De mentorgesprekken.** Een deelnemer hoort bij één groep. Een gesprek koppelt twee deelnemers met een verschillende rol uit dezelfde groep. Alleen wie het voorstel kreeg, kan bevestigen. Groepen, deelnemers en gesprekken zijn niet publiek leesbaar.
 
-**Niet in de database.** Weekblokken, deadlines, blokplanning en leerstoflijst blijven in de browser van de student. Uitlegpagina's staan in de code en wijzigen via een pull request.
+**Niet in de database.** Weekblokken, deadlines, blokplanning en leerstoflijst blijven in de browser van de student. Het roosterbestand wordt daar ingelezen. Alleen de gekozen lessen worden als blokken bewaard. Een vak groepeert de bijbehorende hoofdstukken en hun voortgang. Uitlegpagina's staan in de code en wijzigen via een pull request.
 
 **Van de starter.** `clinics`, `timeSlots` en `bookings` staan nog in de code, omdat tests van de starter ze gebruiken. Ze zijn leeg en geen deel van ons model.
 
@@ -85,7 +87,7 @@ Vijf collecties over ons eigen onderwerp. De cursuscheck op de live site telde z
 | Plan een gesprek | `/afspraak` | Samen een mentorgesprek vastleggen | de kaart, na bevestiging |
 | Over Marge | `/project` | Uitleggen wie dit maakte en waarom | de broncode |
 
-Dat zijn 9 pagina's. Privacy (`/privacy`) en de pagina voor een onbekend adres tellen niet mee.
+Dat zijn negen soorten inhoudspagina’s. De twee detailweergaven krijgen een eigen adres per methode en per fase. Samen met de privacypagina geeft dat 24 publieke adressen. Privacy (`/privacy`) en de pagina voor een onbekend adres tellen niet mee.
 
 ## Navigation labels
 
@@ -102,6 +104,8 @@ De eerste drie zijn de situaties waarin een student hulp zoekt, in gewone woorde
 3. Klik op **Toon methodes**. Je ziet "5 methodes gevonden voor plannen."
 4. Klik op **Maak je weekplanning**. Je ziet de uitleg, de starttijd en de fases waar de methode bij past.
 5. Klik op **Bekijk de uitleg en probeer het**. Je komt bij de weekplanner op `/planning`.
+
+Bij nul resultaten legt de pagina uit welke zoekopdracht niets opleverde. Via **Toon alle methodes voor examens** blijft bijvoorbeeld de fase behouden. **Wis alle filters** brengt alle 13 methodes terug.
 
 Resultaat: je hebt een methode gevonden die bij je fase past en kan er meteen mee beginnen.
 
