@@ -2,15 +2,15 @@
 
 Written by: Gilles, Casper en Anna
 
-Team 9 · teamcode T09-7LPS · bijgewerkt op 3 december 2026. Ons team telt drie leden: Casper, Gilles en Anna. De andere ingeschreven studenten hebben het vak verlaten. Daarom combineert ieder van ons twee van de zes rollen.
+Team 9 · teamcode T09-7LPS · bijgewerkt op 19 december 2026. Ons team telt drie leden: Casper, Gilles en Anna. De andere ingeschreven studenten hebben het vak verlaten. Daarom combineert ieder van ons twee van de zes rollen.
 
 ## Members, roles and pairs
 
 | Teamlid | GitHub | Rollen | Werkpaar |
 |---|---|---|---|
-| Casper Bekaert | CasperBekaert | Releases and repository · Content model and data | Werkt mee met Gilles aan taak 1 (methodes zoeken) |
-| Gilles Lambert | gilles-lambert | Informational task · Research and testing | Werkt met Casper aan taak 1 en voert de gebruikerstests uit |
-| Anna Isachenko | nog te koppelen | Design and accessibility · Transactional task | Werkt met Casper aan taak 2 (mentorgesprek plannen) |
+| Casper | CasperBekaert | Releases and repository · Content model and data | Werkt mee met Gilles aan taak 1 (methodes zoeken) |
+| Gilles | gilles-lambert | Informational task · Research and testing | Werkt met Casper aan taak 1 en voert de gebruikerstests uit |
+| Anna | annaiiii11 | Design and accessibility · Transactional task | Werkt met Casper aan taak 2 (mentorgesprek plannen) |
 
 Waarom deze verdeling: met drie leden voegen we releases samen met het content model, zoals de cursus voor kleine teams voorstelt. Casper is eigenaar van de repository, het Vercel-project en de Neon-database, en maakt als enige migraties. Gilles leidt de informatieve taak en het testen, omdat de gebruikerstest vooral nagaat of studenten een passende methode vinden. Anna combineert design met de transactionele taak, omdat de afspraakflow het meest afhangt van duidelijke formulieren en feedback. Een rol betekent dat je ervoor zorgt dat iets gebeurt, niet dat je het alleen doet: iedereen schrijft code en documenten.
 
@@ -38,6 +38,6 @@ Mist iemand een afspraak, dan neemt een teamgenoot dezelfde dag contact op. Na t
 
 Ieder teamlid zet zelf zijn of haar naam en de datum van akkoord op een regel hieronder.
 
-- Gilles Lambert:
-- Casper Bekaert:
-- Anna Isachenko:
+- Gilles: 19 december 2026
+- Casper:
+- Anna:
