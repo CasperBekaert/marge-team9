@@ -1,31 +1,111 @@
 # D4 · Ontwerpverantwoording
 
+Written by: Casper, aangevuld met hulp van Claude (AI) · bijgewerkt op 19 december 2026
+
 ## Sketches
 
-Eerste opzet: een grote tekstkolom naast een interactieve papieren week. Daaronder drie ingangen en een mentorstrook. De mobiele schets zet deze volgorde onder elkaar.
+Het ontwerp bouwt voort op het klikbare Claude-prototype van Ziel. Er staat geen papieren schets in deze repository. De eerste opzet was:
+
+- **Laptop:** links een grote tekstkolom, rechts een papieren week waar je lagen aan en uit kan zetten. Daaronder drie ingangen en een strook over het mentorgesprek.
+- **Telefoon:** dezelfde volgorde, alles onder elkaar.
+
+Wat daarna veranderde:
+
+- De blokplanning was eerst een lijst. Ze werd opnieuw een kalender die je inkleurt, zoals in het prototype (pull request #2).
+- De labels in de smalle kalender waren te klein en werden vergroot.
 
 ## Palette and type
 
-Marge betekent de ruimte die een haalbare planning nodig heeft. De vormgeving gebruikt een werkboek als uitgangspunt: papierkleur, donkere inkt, een duidelijke schreefloze tekstletter en spaarzaam een cursieve serif. Het weekvoorbeeld is functioneel: je kunt de vier lagen aan- en uitzetten. De illustratie is met CSS gemaakt; geen generieke stockfoto’s of verzonnen testimonialblokken.
+De kleuren staan één keer, als variabelen, in `src/app/(site)/globals.css`. Het uitgangspunt is een werkboek: papier, donkere inkt en markeerstiften.
 
-### Referenties en eigen keuzes
+De contrasten zijn op 19 december 2026 berekend uit de kleurwaarden, met de formule van WCAG 2. Gewone tekst heeft minstens 4,5:1 nodig.
 
-Onderzocht op 24 november 2026: [Siteinspire Education](https://www.siteinspire.com/websites?categories=13), [SuperHi](https://www.superhi.com/), [Una Europa](https://www.una-europa.eu/) en [Awwwards](https://www.awwwards.com/websites/education/). Gebruikt als inspiratie voor typografische hiërarchie, duidelijke educatieve navigatie en ritme. Geen ontwerp of tekst gekopieerd.
+| Tekst | Achtergrond | Contrast | Gebruikt voor |
+|---|---|---|---|
+| Inkt `#1c2b29` | Papier `#fafbf7` | 14,2:1 | gewone tekst |
+| Inkt | Wit `#ffffff` | 14,7:1 | tekst in planners en formulieren |
+| Grijsgroen `#52605b` | Papier | 6,4:1 | inleidingen en kleine tekst |
+| Grijsgroen | Wit | 6,6:1 | kleine tekst in planners |
+| Wit | Inkt | 14,7:1 | knoppen en voettekst |
+| Blauw `#254bdd` | Papier | 6,5:1 | accenten en focusrand |
+| Wit | Blauw | 6,7:1 | een knop onder de muis |
+| Inkt | Lichtblauw `#e7ecff` | 12,5:1 | lesblokken |
+| Inkt | Roze `#f3d2d9` | 10,5:1 | activiteiten |
+| Inkt | Groen `#d9e8cf` | 11,5:1 | studeeruren en gelukte acties |
+| Inkt | Geel `#f1ef87` | 12,2:1 | reserve-uren en de status van een gesprek |
+| Rood `#a22435` | Roze | 5,3:1 | foutmeldingen |
+
+**Letters.** Hanken Grotesk voor alle tekst, 17 px als basis: rustig en goed leesbaar op een scherm. Instrument Serif, cursief, alleen voor één zinsdeel in een titel. Dat geeft het persoonlijke van een notitie in de marge.
+
+**Waarom dit past.** Onze gebruiker heeft al een volle week. Veel lege ruimte en weinig kleur houden het rustig. Kleur krijgt pas betekenis in de planners, waar ze de soort aangeeft.
+
+Ter inspiratie bekeken op 24 november 2026: [Siteinspire Education](https://www.siteinspire.com/websites?categories=13), [SuperHi](https://www.superhi.com/), [Una Europa](https://www.una-europa.eu/) en [Awwwards](https://www.awwwards.com/websites/education/). Geen ontwerp of tekst gekopieerd.
 
 ## Layout at phone and laptop width
 
-Het desktopraster heeft maximaal twee hoofdkolommen; mobiel één. Het rooster heeft interne scroll.
+| | Telefoon (390 px) | Laptop (1100 px) |
+|---|---|---|
+| Menu | onder **Menu**; de knop Plan een gesprek blijft zichtbaar | alle links naast elkaar |
+| Startpagina | tekst boven, weekvoorbeeld eronder | twee kolommen |
+| Weekplanner | dagen in twee kolommen | zeven dagen naast elkaar |
+| Rooster op `/afspraak` | schuift opzij binnen zijn eigen kader | alle zeven dagen in beeld |
+
+Op 19 december 2026 gemeten op de live site: geen enkele pagina uit de sitemap schuift op 390 px als geheel opzij.
 
 ## The principles we applied
 
-De startpagina begint met de situatie van de student. Knoppen zeggen wat er gebeurt. Formulieren hebben zichtbare labels, feedback blijft in de pagina, lege lijsten leggen een volgende stap uit. Een afspraak is eerst een voorstel: alleen bevestiging door de andere persoon verandert de status. Een voorbeeldgroep maakt dit toetsbaar zonder andermans records te gebruiken.
-
-Kleur ondersteunt tekst en is nooit het enige statussignaal. Focusranden, skiplink, semantische koppen, native formulieren en een mobiel menu ondersteunen toetsenbordbediening. Het beschikbaarheidsrooster scrolt binnen zijn eigen vak. Op 390px worden de andere kolommen onder elkaar gezet. Animatie blijft klein en respecteert reduced-motion. Geen automatisch geluid; de luisterfunctie heeft een tekstalternatief.
+1. **Zichtbare status** (Nielsen). Elk gesprek zegt in woorden waar het staat: "Wacht op bevestiging", "Bevestigd" of "Geannuleerd". Waar: `/afspraak`, Jouw gesprekken.
+2. **Fouten voorkomen** (Nielsen). Je kiest een halfuur uit een lijst met momenten waarop jullie allebei vrij zijn. Een bezet moment staat er niet in. Waar: `/afspraak`, Stel een gesprek voor.
+3. **Herkennen in plaats van onthouden** (Nielsen). De fases zijn situaties die een student herkent. De gekozen filters blijven staan en zitten in het adres, zodat de terugknop werkt. Waar: `/methodes`.
+4. **Duidelijke signalen** (affordances en signifiers). Knoppen zeggen wat er gebeurt: "Toon methodes", "Stuur voorstel". Kleur is nooit het enige signaal: een gekozen halfuur kleurt groen en zegt ook "Vrij". Waar: het rooster op `/afspraak`.
+5. **Controle bij de gebruiker** (Nielsen). Geluid en de kaart starten pas als je erop klikt, en een gesprek kan je annuleren. Waar: `/` en `/afspraak`.
 
 ## Forms and feedback
 
-De eigen toegangscode maakt het prototype laagdrempelig zonder e-mail. Wie die code verliest kan de oude toegang niet automatisch herstellen; de uitleg maakt bewaren expliciet. Voor een echte dienst is formele authenticatie en een getoetst gegevensbeleid nodig. De bibliotheek is alleen een voorbeeldlocatie.
+### Een mentorgesprek voorstellen (`/afspraak`)
+
+| Toestand | Wat de gebruiker ziet |
+|---|---|
+| Leeg | Is er nog geen gezamenlijk moment, dan legt een tekst uit wat eerst moet gebeuren. Daarna: halfuur, plaats en een naam. De naam mag leeg blijven. |
+| Bezig | De knoppen staan uit tot het antwoord er is. |
+| Ongeldig | Wie zijn beschikbaarheid wijzigde maar niet bewaarde, ziet "Bewaar eerst je gewijzigde beschikbaarheid." |
+| Vol | "Een van jullie heeft op dit moment al een voorstel of afspraak. Kies een ander halfuur." |
+| Mislukt | "Opslaan is niet gelukt. Je invoer blijft staan. Probeer opnieuw; dubbel verzenden maakt geen dubbele afspraak." Valt de verbinding helemaal weg, dan toont de site nu de Engelse melding "Failed to fetch". Dat is nog te verbeteren (D6, T2). |
+| Herhaald | Hetzelfde verzoek twee keer sturen geeft één gesprek. |
+| Bewaard | "Voorstel opgeslagen. De andere persoon kan nu bevestigen." Onder de knop staat dat er geen e-mail verstuurd wordt. |
+
+### Aansluiten bij een groep (`/afspraak`)
+
+| Toestand | Wat de gebruiker ziet |
+|---|---|
+| Leeg | Twee verplichte velden met een label: een verzonnen naam en de koppelcode van 12 tekens. |
+| Bezig | De knop zegt "Even bewaren…" en staat uit. |
+| Ongeldig | "Deze koppelcode klopt niet. Vraag je mentor om de volledige code." |
+| Vol | "Deze groep is vol. Je mentor kan een nieuwe groep maken." |
+| Mislukt | Zoals hierboven. |
+| Herhaald | De knop staat uit zolang het verzoek loopt. Wie later opnieuw aansluit, wordt een extra groepslid. |
+| Bewaard | Je ziet "Dag," met je naam, en je rooster. |
+
+### Studiemethodes filteren (`/methodes`)
+
+Dit formulier bewaart niets, dus vol, herhaald en bewaard bestaan hier niet. Leeg toont het alle 13 methodes. Zonder resultaat staat er "Geen methode gevonden." met de raad om een ander zoekwoord te proberen. Het werkt ook zonder JavaScript.
+
+### Een blok in de weekplanner (`/planning`)
+
+Dit bewaart in de browser, zonder verzoek. Bezig en herhaald bestaan hier dus niet.
+
+| Toestand | Wat de gebruiker ziet |
+|---|---|
+| Leeg | Dag, begin, einde en omschrijving, met een voorbeeld. Een lege dag zegt "Nog ruimte." |
+| Ongeldig | "Het einduur moet later zijn dan het beginuur." |
+| Vol | "Dit blok overlapt met een ander blok. Kies een vrij tijdstip of pas dat blok aan." |
+| Mislukt | "Bewaren op dit toestel lukt niet. Download je werk voordat je deze pagina sluit." |
+| Bewaard | "Je blok is toegevoegd." en het blok staat in de week. |
 
 ## What makes it our own
 
-De inhoud van Ziel, de vier planningslagen, de concrete studententaal en de werkende mentorafspraak vormen één werkboek. De papieren week en kleurcodering verbinden uitleg met daadwerkelijk doen. Geen fictieve populariteitscijfers of testimonials.
+- **Opbouw:** de startpagina opent met een week die je kan aanpassen, niet met een lijst van diensten.
+- **Planners:** weekplanner, deadlines, blokkalender en leerstoflijst zitten niet in de starter.
+- **Boeken met twee:** bij de starter kies je een vrij tijdslot. Bij ons stelt de ene voor en bevestigt de andere.
+- **Vorm:** papier, inkt en markeerkleuren, eigen letters, en een weekvoorbeeld dat in CSS getekend is. Geen stockfoto's.
+- **Taal:** in het Nederlands, in de jij-vorm, zonder druk: "Niets moet." Geen verzonnen cijfers of getuigenissen.
