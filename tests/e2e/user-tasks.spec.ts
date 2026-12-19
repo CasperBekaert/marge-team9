@@ -155,3 +155,76 @@ test('a timetable file fills the week, skips overlap and survives a reload', asy
   await expect(page.getByRole('button', { name: 'Testvak Economie, 09:00 tot 10:30, wijzigen', exact: true })).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
 })
+
+test('the week shows every half hour; a click fills the form, and a block can run until midnight', async ({ page }) => {
+  await page.goto('/planning')
+  const week = page.locator('.week-grid')
+  await expect(week.locator('.week-times span').nth(1)).toHaveText('00:00')
+  await expect(week.locator('.week-times span').last()).toHaveText('23:30')
+  await expect(week.locator('.week-cell')).toHaveCount(7 * 48)
+  // Tuesday, the last half hour of the day.
+  await week.locator('.week-day').nth(1).locator('.week-cell').nth(47).click()
+  await expect(page.getByLabel('Dag', { exact: true })).toHaveValue('1')
+  await expect(page.getByLabel('Van', { exact: true })).toHaveValue('23:30')
+  await page.getByLabel('Wat ga je doen?', { exact: true }).fill('Laat blok')
+  await page.getByRole('button', { name: 'Voeg blok toe', exact: true }).click()
+  await page.getByRole('button', { name: 'Laat blok, 23:30 tot 24:00, wijzigen', exact: true }).click()
+  await expect(page.getByLabel('Wat ga je doen?', { exact: true })).toBeFocused()
+  await page.getByRole('button', { name: 'Verwijder dit blok', exact: true }).click()
+  await expect(page.getByRole('button', { name: /Laat blok/ })).toHaveCount(0)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
+})
+
+test('chapters belong to a subject, and the older flat list is kept', async ({ page }) => {
+  await page.addInitScript(() => {
+    if (!localStorage.getItem('marge-leerstof-v2'))
+      localStorage.setItem(
+        'marge-hoofdstukken-v1',
+        JSON.stringify([
+          { id: '1', subject: 'Frans', title: 'Bloc 1', done: true },
+          { id: '2', subject: 'frans', title: 'Bloc 2', done: false },
+        ]),
+      )
+  })
+  await page.goto('/planning')
+  const list = page.locator('#leerstof')
+  await expect(list.getByText('1 van 2 gekend', { exact: true })).toBeVisible()
+  await list.getByLabel('Vak', { exact: true }).fill('Economie')
+  await list.getByRole('button', { name: 'Voeg vak toe', exact: true }).click()
+  const chapter = list.getByLabel('Hoofdstuk toevoegen aan Economie', { exact: true })
+  await expect(chapter).toBeFocused()
+  await chapter.fill('Vraag en aanbod')
+  await chapter.press('Enter')
+  await chapter.fill('Elasticiteit')
+  await chapter.press('Enter')
+  await expect(list.getByText('0 van 2 gekend', { exact: true })).toBeVisible()
+  await list.getByLabel('Vak', { exact: true }).fill('economie')
+  await list.getByRole('button', { name: 'Voeg vak toe', exact: true }).click()
+  await expect(list.getByRole('alert')).toContainText('staat er al')
+  await list.getByRole('button', { name: 'Verwijder vak Frans en zijn hoofdstukken', exact: true }).click()
+  await list.getByRole('button', { name: 'Ongedaan maken', exact: true }).click()
+  await page.reload()
+  await expect(list.locator('.chapter-subject')).toHaveCount(2)
+  await expect(list.getByText('Elasticiteit', { exact: true })).toBeVisible()
+})
+
+test('each planner prints alone, not with the whole page', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.print = () => {}
+  })
+  await page.goto('/planning')
+  const tools = ['weekplanner', 'deadlines', 'blokplanner', 'leerstof']
+  for (const id of tools) {
+    await page.emulateMedia({ media: 'screen' })
+    await page.locator(`#${id}`).getByRole('button', { name: 'Afdrukken / PDF', exact: true }).click()
+    await page.emulateMedia({ media: 'print' })
+    for (const other of tools) {
+      const box = page.locator(`#${other}`)
+      await (other === id ? expect(box).toBeVisible() : expect(box).toBeHidden())
+    }
+    await expect(page.getByRole('heading', { level: 1 })).toBeHidden()
+  }
+  // After printing, the page prints as a whole again.
+  await page.evaluate(() => window.dispatchEvent(new Event('afterprint')))
+  await expect(page.locator('.print-hide')).toHaveCount(0)
+})

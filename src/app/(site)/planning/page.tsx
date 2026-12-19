@@ -1,7 +1,6 @@
 import { BlockPlanner } from '@/components/marge/BlockPlanner'
 import { FocusSound } from '@/components/marge/Audio'
 import { PageIntro, Note } from '@/components/marge/Shell'
-import { WeekIllustration } from '@/components/marge/StudyTools'
 import { WeekPlanner, Deadlines, Chapters } from '@/components/marge/PlanningTools'
 export const metadata = { title: 'Maak ruimte in je week' }
 export default function Planning() {
@@ -92,16 +91,6 @@ export default function Planning() {
       </section>
       <BlockPlanner />
       <Chapters />
-      <details className="tool">
-        <summary>Liever op papier?</summary>
-        <p style={{ marginTop: 20 }}>
-          Gebruik de knop Afdrukken / PDF in de planners. Je browser biedt Afdrukken en Opslaan als
-          PDF. Een lege planner kan je ook afdrukken voordat je blokken toevoegt.
-        </p>
-        <div style={{ maxWidth: 500 }}>
-          <WeekIllustration />
-        </div>
-      </details>
     </div>
   )
 }
