@@ -1,22 +1,52 @@
 # D1 · Projectbrief
 
+Written by: Gilles, met hulp van Claude (AI) · bijgewerkt op 19 december 2026
+
 ## What the site is for
 
-Marge helpt eerstejaarsstudenten overzicht maken in een volle studieweek. Het combineert praktische studiemethodes met een gedeelde planner voor een mentorgesprek. De inhoud bouwt voort op Ziels aangeleverde Claude-artifact over coaching en diversiteit. Het is een zelfstandig studieproject, geen officiële universiteitsdienst.
+Marge helpt eerstejaarsstudenten om overzicht te krijgen in een volle studieweek, zodat mentoren hun gesprekken kunnen gebruiken voor echte vragen in plaats van voor praktisch heen-en-weer.
+
+Marge is een fictieve dienst: een zelfstandig studieproject van Team 9, geen officiële dienst van een universiteit. De site biedt korte studiemethodes, planners en een manier om samen een mentorgesprek vast te leggen. De inhoud bouwt voort op het Claude-prototype over coaching en diversiteit dat Ziel aanleverde.
 
 ## Its users
 
-Een eerstejaarsstudent zoekt houvast zonder een ingewikkeld product te leren. Een ouderejaarsmentor wil samen een haalbaar moment vinden en de student helpen keuzes te maken. Zowel studenten met weinig tijd als studenten die uitleg liever beluisteren moeten kunnen beginnen.
+- **Een eerstejaarsstudent** zoekt een studieaanpak die past bij waar hij nu staat, zodat hij vandaag kan beginnen.
+- **Een mentee** legt een gesprek met zijn mentor vast, zodat beiden zeker weten wanneer en waar ze afspreken.
+- **Een ouderejaarsmentor** deelt zijn vrije halfuren, zodat hij een moment vindt zonder losse berichten.
+
+**Twee vergelijkbare sites**, bekeken op 19 december 2026:
+
+- [UGent, Efficiënter studeren](https://www.ugent.be/student/nl/studieloopbaan/studeren/efficientstuderen.htm): bundelt een leerpad, een brochure, planningsdocumenten en contact met het monitoraat op één pagina. Geleerd: hulp van een persoon hoort naast de tools te staan. Dat bevestigt onze keuze om "Plan een gesprek" bovenaan elke pagina te zetten.
+- [Universiteit Antwerpen, Een goede planning maken](https://www.uantwerpen.be/nl/studentenleven/welzijn-voor-studenten/succesvol-studeren/een-goede-planning-maken/): deelt het advies op per termijn (semester, week, examens). Geleerd: studenten zoeken vanuit hun situatie. Dat bevestigt onze keuze om methodes op fase te laten filteren.
+
+**Wat we nog niet weten:**
+
+- Vinden studenten zonder hulp een passende methode? Dat kijken we na in de gebruikerstest van D6, vóór hand-in 2.
+- Begrijpen mentor en mentee het verschil tussen "voorgesteld" en "bevestigd"? Zelfde test, tweede taak.
+- Spaart het importeren van een lesrooster echt tijd uit? De gebruiker van 3 december vroeg erom (D6, B3). We vragen het aan de volgende testpersoon, vóór de finale hand-in.
 
 ## The two tasks, ranked
 
-1. Een passende studiemethode vinden: filter op fase, soort en zoekterm, lees de methode en ga naar het werkblad. Mislukken kost overzicht en kan leiden tot een onhaalbare studieaanpak.
-2. Samen een mentorgesprek plannen: mentor maakt groep, mentee sluit aan, beiden bewaren vrije halfuren, één stelt voor en de ander bevestigt. Mislukken veroorzaakt misverstanden of dubbele afspraken.
+1. **Een passende studiemethode vinden** (informatief). Resultaat: de student opent een methode die past bij zijn fase en kan er meteen mee starten. Als dit mislukt, begint hij aan een aanpak die niet past, of stelt hij het uit.
+2. **Samen een mentorgesprek plannen** (transactioneel). Resultaat: één bewaard gesprek dat mentor en mentee allebei als bevestigd zien. Als dit mislukt, ontstaan misverstanden of dubbele afspraken.
+
+De eerste taak moet eerst werken, omdat elke student ze alleen kan gebruiken, ook zonder mentor. Wie geen afspraak kan maken, kan zijn mentor nog een bericht sturen. Wie geen methode vindt, heeft niets aan de site.
 
 ## Constraints
 
-Uitsluitend verzonnen namen en testafspraken; geen betalingen, geen nieuwe betaalde abonnementen, geen echte persoonlijke of studiegegevens. Publieke broncode zonder sleutels. Nederlands als hoofdtaal. Publiek lezen en filteren werkt zonder JavaScript. Gedeelde afspraken vereisen JavaScript en de database. Audio speelt uitsluitend na een bewuste klik.
+- Alleen testgegevens: verzonnen namen en afspraken, nooit echte persoonsgegevens.
+- Geen betalingen.
+- Alleen gratis plannen.
+- Het team telt drie leden en heeft geen budget. De broncode is publiek en bevat geen sleutels.
+- De site is in het Nederlands. Methodes lezen en filteren werkt ook zonder JavaScript.
 
 ## Not in this version
 
-Geen officiële mentorregistratie, e-mails, automatische videolinks, echte bibliotheekreservering, agenda-synchronisatie, medische coaching of studentdossier. Persoonlijke studieplanners staan op het eigen toestel; gedeelde afspraken in Postgres. Menselijke gebruikerstest, individuele codebijdragen en indiening gebeuren pas door het team.
+| Niet in deze versie | Waarom | Opnieuw bekijken als |
+|---|---|---|
+| Officiële registratie van mentoren en studentdossiers | We verwerken geen echte persoonsgegevens | een opleiding de site echt wil gebruiken |
+| E-mails en herinneringen | Daarvoor zijn echte e-mailadressen nodig | gebruikers afspraken blijken te vergeten |
+| Automatische videolinks | Mentor en mentee kunnen zelf een link afspreken | gebruikers in tests vastlopen bij een online gesprek |
+| Een ruimte reserveren in de bibliotheek | De bibliotheek is enkel een voorbeeldlocatie | de bibliotheek wil meewerken |
+| Automatisch gelijklopen met een agenda | Een bevestigd gesprek downloaden als agendabestand volstaat nu | testpersonen hun planner niet bijhouden zonder koppeling |
+| Medische of psychologische begeleiding | Dat is werk voor professionals | niet gepland |
