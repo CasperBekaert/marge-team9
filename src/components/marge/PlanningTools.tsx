@@ -1,5 +1,6 @@
 'use client'
 import { playSaved } from './Audio'
+import { TimetableImport } from './TimetableImport'
 import { useEffect, useState, type FormEvent } from 'react'
 // Hydrate saved browser data after the server render; subsequent changes sync back to storage.
 /* eslint-disable react-hooks/set-state-in-effect */
@@ -129,6 +130,27 @@ export function WeekPlanner() {
           }
         />
       </div>
+      <TimetableImport
+        planned={blocks}
+        onImport={(lessons) => {
+          setBlocks((bs) =>
+            [
+              ...bs,
+              ...lessons.map(({ day, from, to, name }) => ({
+                id: crypto.randomUUID(),
+                day,
+                from,
+                to,
+                name,
+                kind: 'lessen',
+              })),
+            ].sort((a, b) => a.from.localeCompare(b.from)),
+          )
+          setError('')
+          setNotice('')
+          playSaved()
+        }}
+      />
       <div className="tab-row" aria-label="Soort blok">
         {kinds.map((k, i) => (
           <button key={k} className="tab" aria-pressed={kind === k} onClick={() => setKind(k)}>
