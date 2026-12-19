@@ -21,8 +21,8 @@ Marge is een fictieve dienst: een zelfstandig studieproject van Team 9, geen off
 
 **Wat we nog niet weten:**
 
-- Vinden studenten zonder hulp een passende methode? Dat kijken we na in de gebruikerstest van D6, vóór hand-in 2.
-- Begrijpen mentor en mentee het verschil tussen "voorgesteld" en "bevestigd"? Zelfde test, tweede taak.
+- Vinden studenten zonder hulp een passende methode? Bij één persoon lukte dat op 19 december 2026 (D6, ronde 2). We kijken het opnieuw na in de hertest, vóór de finale hand-in.
+- Begrijpen mentor en mentee het verschil tussen "voorgesteld" en "bevestigd"? Dat testen we in de hertest, met de tweede taak.
 - Spaart het importeren van een lesrooster echt tijd uit? De gebruiker van 3 december vroeg erom (D6, B3). We vragen het aan de volgende testpersoon, vóór de finale hand-in.
 
 ## The two tasks, ranked

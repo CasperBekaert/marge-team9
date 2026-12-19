@@ -2,13 +2,15 @@
 
 Written by: Casper en Gilles, aangevuld met hulp van Claude (AI) · bijgewerkt op 19 december 2026
 
-**Stand.** Op 3 december 2026 bevroeg Gilles een echte gebruiker (ronde 1). Die voerde de hoofdtaak niet volledig uit. Een test waarin iemand de hoofdtaak zelf doet, moet dus nog gebeuren. De technische controles zijn door AI-tools uitgevoerd en vervangen geen gebruikerstest. Er zijn geen citaten, tijden of scores verzonnen.
+**Stand.** Op 3 december 2026 bevroeg Gilles een eerste gebruiker (ronde 1). Op 19 december 2026 voerde een tweede persoon de hoofdtaak zelf en zonder hulp uit (ronde 2). De hertest na de wijzigingen moet nog gebeuren. De technische controles zijn door AI-tools uitgevoerd en vervangen geen gebruikerstest. Er zijn geen citaten, tijden of scores verzonnen.
 
 ## What was tested, and how
 
 **Ronde 1, met een gebruiker.** 3 december 2026, op de live site, op een laptop, afgenomen door Gilles. De deelnemer bouwde niet mee. Het was vooral een bevraging: hoe de site werkt, of hij ze in zijn dagelijks leven zou gebruiken, en wat hij van de opmaak vond. Het lukte met wat hulp. De browser en de plaats zijn niet genoteerd.
 
-**De hoofdtaak, woord voor woord, voor de volgende test:** "Je hebt moeite met plannen. Zoek op deze site een methode die je zelf kan doen om je week te plannen, en begin eraan." De taak is geslaagd als de persoon zonder hulp op de weekplanner uitkomt.
+**Ronde 2, met een gebruiker.** 19 december 2026, op de live site, op een telefoon en een computer, met Chrome en Edge. De deelnemer zit niet in het team. Hij zocht zelf een methode om zijn week te plannen en begon eraan. Dat lukte zonder hulp. Daarna gaf hij opmerkingen over de planners en de uitleg. Niet genoteerd: welke browser op welk toestel, en of hij de site al kende.
+
+**De hoofdtaak, woord voor woord, voor de hertest:** "Je hebt moeite met plannen. Zoek op deze site een methode die je zelf kan doen om je week te plannen, en begin eraan." De taak is geslaagd als de persoon zonder hulp op de weekplanner uitkomt.
 
 **Technische controles.** 24 november 2026: tests, opmaak en toegankelijkheid. 19 december 2026: beide taken op de live site met verzonnen gegevens, en beide taken met alleen het toetsenbord op 390 en 1100 px. Die laatste controle gebeurde op een lokale kopie van de site.
 
@@ -24,16 +26,16 @@ Volgens de cursuspagina evalueert Team 6 onze site. Die evaluatie is nog niet in
 | B2 | Hij wilde meer afbeeldingen. | De pagina's zijn tekstrijk. | Of beelden helpen om een methode te kiezen, of alleen mooier zijn. |
 | B3 | Hij wilde TimeEdit in de site, om te zien welke uren hij les heeft. | Lessen met de hand overtypen is te veel werk om te beginnen. | Of studenten hun rooster vlot als bestand kunnen downloaden. |
 
-### Externe feedback, doorgegeven op 19 december 2026
+### Ronde 2: de gebruiker van 19 december 2026
 
-Iemand buiten het team bekeek de site en gaf opmerkingen aan Gilles. Toestel, browser en of de hoofdtaak zonder hulp lukte, zijn nog niet genoteerd.
+De hoofdtaak lukte zonder hulp. Dit zijn zijn opmerkingen.
 
-| # | Wat die persoon zei | Wat wij denken dat het betekent | Wat we niet zeker weten |
+| # | Wat hij zei | Wat wij denken dat het betekent | Wat we niet zeker weten |
 |---|---|---|---|
 | E1 | Het audiofragment van een minuut moet een video worden die alles visueel uitlegt. | Bevestigt B1: twee mensen willen de uitleg zien in plaats van horen. | Of bezoekers de video ook starten. |
 | E2 | Wie een planner afdrukt, krijgt de hele pagina in plaats van alleen de planning, deadlines of leerstoflijst. | De knop Afdrukken / PDF deed niet wat ze beloofde. | Hoe het afdrukt vanaf een telefoon. |
 | E3 | "Liever op papier?" mag weg, want het biedt geen meerwaarde. | Elke planner heeft al een afdrukknop. | |
-| E4 | In de leerstoflijst wil die persoon één keer een vak invullen en er daarna hoofdstukken aan toevoegen. | Het vak telkens opnieuw kiezen kost tijd en verbergt de structuur. | |
+| E4 | In de leerstoflijst wil hij één keer een vak invullen en er daarna hoofdstukken aan toevoegen. | Het vak telkens opnieuw kiezen kost tijd en verbergt de structuur. | |
 | E5 | De weekplanner moet standaard een lege week tonen, van 0:00 tot en met 23:30, per halfuur. | Zonder raster zie je niet waar er nog ruimte is. | Of een volledige dag op een telefoon niet te lang is. |
 
 ### Technische controle van 19 december 2026
@@ -61,7 +63,7 @@ Tijdens implementatie gevonden en hersteld: JSX-fout in lokale planner, nullable
 | T1 | niet opgelost | De taak lukt, maar kost te veel stappen. Een tweede knop onder het rooster of bediening met pijltjes is de volgende stap. |
 | T2 | niet opgelost | Te verbeteren vóór de finale hand-in. |
 
-**Hertest:** gepland vóór de finale hand-in, met iemand die de hoofdtaak zelf uitvoert en daarna een lesrooster overneemt.
+**Hertest:** gepland vóór de finale hand-in, zodra de wijzigingen live staan. Iemand voert dezelfde hoofdtaak opnieuw uit, drukt zijn week af en maakt een leerstoflijst.
 
 ### Technische hertest van 24 november 2026
 
@@ -92,7 +94,7 @@ Lokale controles: lint, types en drie gerichte tests geslaagd (schrikkeljaren/ja
 
 ## Not tested yet
 
-**Wat er nu mis kan gaan:** we weten niet of een student zonder hulp een passende methode vindt. Ook niet getest: een schermlezer, een echte telefoon en een echt TimeEdit-bestand.
+**Wat er nu mis kan gaan:** één persoon vond zonder hulp een methode, maar dat zegt nog niet dat anderen dat ook kunnen. Nog door geen gebruiker getest: een mentorgesprek plannen (taak 2). Ook niet getest: een schermlezer, de nieuwe planners op een echte telefoon en een echt TimeEdit-bestand.
 
 ### Menselijke test: nog uit te voeren
 
