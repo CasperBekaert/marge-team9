@@ -39,5 +39,5 @@ Mist iemand een afspraak, dan neemt een teamgenoot dezelfde dag contact op. Na t
 Ieder teamlid zet zelf zijn of haar naam en de datum van akkoord op een regel hieronder.
 
 - Gilles: 19 december 2026
-- Casper:
+- Casper: 19 december 2026
 - Anna:
