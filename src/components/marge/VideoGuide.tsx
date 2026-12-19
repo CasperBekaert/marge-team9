@@ -37,7 +37,7 @@ export function VideoGuide({
         <p>{transcript}</p>
       </details>
       <p className="smallprint">
-        Getekende presentatrice en synthetische vertelstem. Stem gemaakt met{' '}
+        Getekende presentatrice en synthetische vertelstem. Video gemaakt met Claude, stem met{' '}
         <a href="https://elevenlabs.io/">ElevenLabs</a>.
       </p>
     </section>
