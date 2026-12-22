@@ -1381,7 +1381,7 @@ input[type='radio'] {
   flex-wrap: wrap;
 }
 .sound-setting button {
-  color: inherit;
+  color: var(--ink);
   border: 1px solid currentColor;
 }
 .focus-sound {

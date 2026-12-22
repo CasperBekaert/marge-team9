@@ -626,8 +626,9 @@ export function MentorPlanner() {
             <section className="tool">
               <h3>Hier spreken jullie af.</h3>
               <p>
-                De Krook, Miriam Makebaplein 1 in Gent. Dit is een voorbeeldlocatie: Marge
-                reserveert geen ruimte en is niet verbonden aan de bibliotheek.
+                Bibliotheek De Krook, Miriam Makebaplein 1 in Gent. Neem de hoofdingang aan het
+                plein via de Kuiperskaai. De kaart toont het gebouw. Dit is een voorbeeldlocatie:
+                Marge reserveert geen ruimte en is niet verbonden aan de bibliotheek.
               </p>
               <MapEmbed />
             </section>
