@@ -10,7 +10,7 @@ Written by: Casper en Gilles, met hulp van Claude en Codex (AI) · bijgewerkt op
 
 **Ronde 2, met een gebruiker.** 19 december 2026, op de live site, op een telefoon en een computer, met Chrome en Edge. De deelnemer zit niet in het team. Hij zocht zelf een methode om zijn week te plannen en begon eraan. Dat lukte zonder hulp. Daarna gaf hij opmerkingen over de planners en de uitleg. Niet genoteerd: welke browser op welk toestel, en of hij de site al kende.
 
-**Ronde 3, hertest met een gebruiker.** 21 december 2026, op de vernieuwde live site, op een telefoon met Google Chrome. Een nieuwe deelnemer buiten het team maakte een planning en drukte die af. Dat lukte zonder hulp. Hij had geen opmerkingen meer. Een mentorgesprek plannen (taak 2) maakte geen deel uit van deze test.
+**Ronde 3, hertest met een gebruiker.** 21 december 2026, op de vernieuwde live site, op een telefoon met Google Chrome. Een nieuwe deelnemer buiten het team maakte een planning, drukte die af en plande een mentorgesprek (taak 2). Alles lukte zonder hulp. Hij had geen opmerkingen meer.
 
 **De hoofdtaak, woord voor woord, voor de hertest:** "Je hebt moeite met plannen. Zoek op deze site een methode die je zelf kan doen om je week te plannen, en begin eraan." De taak is geslaagd als de persoon zonder hulp op de weekplanner uitkomt.
 
@@ -93,7 +93,7 @@ De [eerdere technische notities](https://github.com/CasperBekaert/marge-team9/bl
 
 ## Not tested yet
 
-**Hertest met een deelnemer.** Vraag een eerstejaarsstudent buiten het team om de hoofdtaak bovenaan dit verslag te herhalen met de gewijzigde versie. Vraag toestemming voor anonieme notities. Laat de deelnemer zonder uitleg beginnen. Laat daarna een week afdrukken, een vak met twee hoofdstukken toevoegen en in een eigen voorbeeldgroep een afspraak voorstellen en bevestigen. Gebruik verzonnen gegevens. Noteer per taak de datum, het toestel, de browser, wat er gebeurde, welke hulp nodig was en wat er daarna veranderde.
+**Volgende test met een deelnemer.** Op 21 december 2026 lukten beide taken zonder hulp op een telefoon met Chrome (ronde 3). Nog niet door een gebruiker getest: beide taken op een computer na de wijzigingen, de lesrooster-import met een echt TimeEdit-bestand, en de vraag waar beelden zouden helpen (B2). Noteer bij een volgende test de datum, het toestel, de browser, wat er gebeurde en welke hulp nodig was.
 
 Open bij de technische controle blijven een tweede fysiek toestel, een schermlezer, een echte TimeEdit-export, afdrukken in Safari, een wijziging via het live CMS en controle van de uitgaande analyticsaanvraag in een normale browser. Het herstel van de live database is niet beproefd. Zie [D2](requirements.md) en [D7](handover.md) voor de opvolging.
 
