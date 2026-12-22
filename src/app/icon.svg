@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Marge</title>
+  <rect width="32" height="32" rx="6" fill="#fafbf7"/>
+  <path fill="#1c2b29" d="M2 24V8h4.5v2C7.4 8.5 9 7.6 11 7.6c2.1 0 3.6.9 4.5 2.6 1.1-1.7 2.7-2.6 4.8-2.6 3.5 0 5.2 2.3 5.2 6.1V24H21v-9.5c0-1.9-.8-2.9-2.4-2.9-1.7 0-2.7 1.3-2.7 3.4v9h-4.5v-9.5c0-1.9-.8-2.9-2.3-2.9-1.7 0-2.6 1.3-2.6 3.4v9Z"/>
+  <path fill="#254bdd" d="M27 20h4v4h-4z"/>
+</svg>

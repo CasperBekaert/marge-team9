@@ -60,3 +60,22 @@ test('both maps point to De Krook', async ({ page }) => {
   await page.getByRole('button', { name: 'Toon de kaart van OpenStreetMap' }).click()
   await expect(frame).toHaveAttribute('src', /marker=51\.04905%2C3\.7288$/)
 })
+
+test('the sound control follows the footer column and the tab icon loads', async ({ page }) => {
+  await page.goto('/')
+  const icon = page.locator('link[rel="icon"][type="image/svg+xml"]')
+  await expect(icon).toHaveAttribute('href', /icon\.svg/)
+  const response = await page.request.get(await icon.evaluate((el: HTMLLinkElement) => el.href))
+  expect(response.ok()).toBe(true)
+  expect(response.headers()['content-type']).toContain('image/svg+xml')
+
+  // Only wide screens expose a missing max-width on the sound settings.
+  for (const width of [page.viewportSize()!.width, 1920]) {
+    await page.setViewportSize({ width, height: 900 })
+    const column = await page.locator('.footer-bottom').boundingBox()
+    const row = await page.locator('.sound-setting').boundingBox()
+    expect(row!.x).toBeCloseTo(column!.x, 0)
+    expect(row!.width).toBeCloseTo(column!.width, 0)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  }
+})
