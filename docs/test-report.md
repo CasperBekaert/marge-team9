@@ -48,6 +48,7 @@ De hoofdtaak lukte zonder hulp. Dit zijn zijn opmerkingen.
 | T2 | Zonder verbinding op Bewaar beschikbaarheid klikken geeft de Engelse melding "Failed to fetch". Het gekozen halfuur blijft wel staan. Getest op een lokale kopie. | Een gebruiker begrijpt niet wat er misging en of er iets bewaard is. | Hoe vaak dit voorkomt. |
 | T3 | De locatietekst vermeldt De Krook. De kaart toont een speld aan de Kouter. De externe link gebruikt dezelfde coördinaten. | De gebruiker kan op de verkeerde plaats uitkomen. | Welke ingang het team precies wil aangeven. Zie [D5b](decisions/integration.md). |
 | T4 | De drie fasepagina’s hebben elk een eigen hoofdtitel, maar dezelfde tabtitel ‘Marge’. | Meerdere geopende fases zijn moeilijk te onderscheiden. | Of gebruikers meerdere fases tegelijk openen. |
+| T5 | Op 22 december was de tekst van ‘Bewaargeluid’ onderaan de live startpagina wit op wit, zowel vóór als na een klik. Bij aanwijzen bleef de tekst wit op een bijna witte achtergrond. | De gebruiker kan de functie en de stand niet aflezen. | Hoe vaak gebruikers deze instelling zoeken. |
 
 ## What we changed, and the retest
 
@@ -62,8 +63,9 @@ Op **19 december 2026** controleerde Codex de gepubliceerde [versie 702c2f5](htt
 | B2 | Uitgesteld. De vraag naar meer afbeeldingen zegt nog niet welke beelden helpen. | Vraag bij de hertest waar een illustratie het kiezen gemakkelijker had gemaakt. |
 | T1 | Opgelost. Het rooster is één tabstop. Pijltjes verplaatsen de focus, Spatie of Enter selecteert een halfuur. | Van zondag 15.00 uur naar bewaren ging eerst met 16 keer Shift+Tab. Bij de lokale hertest op 390 en 1100 px volstond één Tab. Shift+Tab keert terug naar het gekozen vakje. [Focus in het rooster op 1100 px](img/afspraak-rooster-1100.png). |
 | T2 | Opgelost. Als er geen antwoord komt, blijft de keuze staan en verschijnt een Nederlandse uitleg bij de bewaarknop. | In Chrome de verbinding verbroken vóór het bewaren. Na herstel met Enter opnieuw bewaard en na herladen hetzelfde halfuur teruggevonden op beide breedtes. [Herstelmelding op 390 px](img/afspraak-herstel-390.png). |
-| T3 | Open. De markering en de kaartlink moeten samen worden aangepast. | De kaart laadde na een klik. Het beeld en het geschreven adres komen niet overeen. Controleer beide links na aanpassing. |
+| T3 | De voorgestelde wijziging gebruikt één locatie voor beide kaarten en noemt de hoofdingang. | Nog te testen op de live site. Bevestig een bibliotheekafspraak en vergelijk de kaart na een klik met de externe link en het adres op 390 en 1100 px. |
 | T4 | Open. Geef elke fase een onderscheidende tabtitel. | De inhoud en de hoofdtitels zijn wel verschillend. |
+| T5 | De knop krijgt de donkere tekstkleur van de site. | Nog te testen op de live site. Ga met Tab naar de knop, wissel met Spatie en controleer tekst en focus in beide standen, ook bij aanwijzen. |
 
 Ook gecontroleerd op 19 december: [#4](https://github.com/CasperBekaert/marge-team9/pull/4) geeft bij een leeg zoekresultaat een uitweg. Met ‘xyzxyz’ binnen Examens verdwenen de resultaten. Met behoud van die fase verschenen weer zeven methodes. Na [#5](https://github.com/CasperBekaert/marge-team9/pull/5) gaf `/clinics` een 404.
 

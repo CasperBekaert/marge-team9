@@ -273,6 +273,10 @@ export function EnergyPicker() {
     </div>
   )
 }
+// Both map views point to the library building. The text identifies the main entrance.
+const krookLat = 51.04905
+const krookLon = 3.7288
+
 export function MapEmbed() {
   const [open, setOpen] = useState(false)
   return (
@@ -281,7 +285,7 @@ export function MapEmbed() {
         <iframe
           className="map-frame"
           title="OpenStreetMap: voorbeeldlocatie Bibliotheek De Krook in Gent"
-          src="https://www.openstreetmap.org/export/embed.html?bbox=3.7210%2C51.0470%2C3.7290%2C51.0530&layer=mapnik&marker=51.0503%2C3.7254"
+          src={`https://www.openstreetmap.org/export/embed.html?bbox=3.7248%2C51.04605%2C3.7328%2C51.05205&layer=mapnik&marker=${krookLat}%2C${krookLon}`}
           loading="lazy"
         />
       ) : (
@@ -297,7 +301,7 @@ export function MapEmbed() {
         Bij het openen ontvangt OpenStreetMap onder meer je IP-adres. Kaartgegevens ©{' '}
         <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-bijdragers</a>.{' '}
         <a
-          href="https://www.openstreetmap.org/?mlat=51.0503&mlon=3.7254#map=17/51.0503/3.7254"
+          href={`https://www.openstreetmap.org/?mlat=${krookLat}&mlon=${krookLon}#map=17/${krookLat}/${krookLon}`}
           target="_blank"
           rel="noreferrer"
         >
