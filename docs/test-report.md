@@ -2,7 +2,7 @@
 
 Written by: Casper en Gilles, met hulp van Claude en Codex (AI) · bijgewerkt op 19 december 2026
 
-**Stand.** Op 3 december 2026 bevroeg Gilles een eerste gebruiker (ronde 1). Op 19 december 2026 voerde een tweede persoon de hoofdtaak zelf en zonder hulp uit (ronde 2). Na de wijzigingen voerde Codex technische hertests uit. Op 22 december 2026 gaf Gilles een hertest door van een nieuwe deelnemer buiten het team (ronde 3). De technische controles zijn door AI-tools uitgevoerd en vervangen geen gebruikerstest. Er zijn geen citaten, tijden of scores verzonnen.
+**Stand.** Op 3 december 2026 bevroeg Gilles een eerste gebruiker (ronde 1). Op 19 december 2026 voerde een tweede persoon de hoofdtaak zelf en zonder hulp uit (ronde 2). Na de wijzigingen voerde Codex technische hertests uit. Op 21 december 2026 hertestte een nieuwe deelnemer buiten het team de vernieuwde site (ronde 3). De technische controles zijn door AI-tools uitgevoerd en vervangen geen gebruikerstest. Er zijn geen citaten, tijden of scores verzonnen.
 
 ## What was tested, and how
 
@@ -10,7 +10,7 @@ Written by: Casper en Gilles, met hulp van Claude en Codex (AI) · bijgewerkt op
 
 **Ronde 2, met een gebruiker.** 19 december 2026, op de live site, op een telefoon en een computer, met Chrome en Edge. De deelnemer zit niet in het team. Hij zocht zelf een methode om zijn week te plannen en begon eraan. Dat lukte zonder hulp. Daarna gaf hij opmerkingen over de planners en de uitleg. Niet genoteerd: welke browser op welk toestel, en of hij de site al kende.
 
-**Ronde 3, hertest met een gebruiker.** Doorgegeven aan Gilles op 22 december 2026, na de wijzigingen van 19 december. Een nieuwe deelnemer buiten het team testte de vernieuwde live site op een telefoon. Hij had geen opmerkingen meer. Niet genoteerd: de precieze datum, de browser, welke opdrachten hij uitvoerde en of dat zonder hulp lukte.
+**Ronde 3, hertest met een gebruiker.** 21 december 2026, op de vernieuwde live site, op een telefoon met Google Chrome. Een nieuwe deelnemer buiten het team maakte een planning en drukte die af. Dat lukte zonder hulp. Hij had geen opmerkingen meer. Een mentorgesprek plannen (taak 2) maakte geen deel uit van deze test.
 
 **De hoofdtaak, woord voor woord, voor de hertest:** "Je hebt moeite met plannen. Zoek op deze site een methode die je zelf kan doen om je week te plannen, en begin eraan." De taak is geslaagd als de persoon zonder hulp op de weekplanner uitkomt.
 
