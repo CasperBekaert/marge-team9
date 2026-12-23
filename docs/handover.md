@@ -30,12 +30,10 @@ Marge is een studieproject van Team 9. Gebruik verzonnen gegevens. De rollen hie
 
 ## Left out, and in which order
 
-1. **Locatie, R9 en T3.** Herstel de markering en de kaartlink voor De Krook. Een verkeerde ingang of straat kan een student een gesprek doen missen. Gebruik intussen het geschreven adres.
-2. **Pakketonderhoud.** Onderzoek eerst de meldingen over `cross-spawn` en `ws` in [D6](test-report.md). Werk de afhankelijkheden gericht bij op een branch, voer de volledige suite uit en vergelijk de audit met de vorige versie.
-3. **Afspraken, R5.** Test het terugkomen op een tweede fysiek toestel. Herhaal bij roosterwijzigingen de [toetsenbord- en verbindingsproef](test-report.md) van T1 en T2.
-4. **Toegang en continuïteit, R8 en R13.** Controleer de redactiewijziging met een live redacteursaccount. Rond de open uitnodigingen af. Anna koppelt zelf GitHub, dateert haar akkoord en levert een eigen gemergede codewijziging. Test een herstelkopie in een aparte omgeving vóór afhankelijkheid van één beheerder een probleem wordt.
-5. **Beelden en import, B2.** Beide taken zijn op 21 december zonder hulp hertest (R14). Vraag bij een volgende test op welke plaats beeld hielp of ontbrak. Test de import met een echte, geanonimiseerde TimeEdit-export. Verbeter de tabtitels van de fases (T4) en het verouderde beeld in de video.
-6. **Meting, R10.** Controleer in een gewone browser de uitgaande pageview na een zoekopdracht en kijk of het pad in Vercel verschijnt. Bewaar geen toegangscodes of ingevoerde tekst als bewijs.
+1. **Pakketonderhoud.** Onderzoek eerst de meldingen over `cross-spawn` en `ws` in [D6](test-report.md). Werk de afhankelijkheden gericht bij op een branch, voer de volledige suite uit en vergelijk de audit met de vorige versie.
+2. **Afspraken, R5.** Test het terugkomen op een tweede fysiek toestel. Herhaal bij roosterwijzigingen de [toetsenbord- en verbindingsproef](test-report.md) van T1 en T2.
+3. **Toegang en continuïteit, R8.** Controleer de redactiewijziging met een live redacteursaccount. Test een herstelkopie in een aparte omgeving vóór afhankelijkheid van één beheerder een probleem wordt.
+4. **Beelden en import, B2.** Beide taken zijn op 21 december zonder hulp hertest (R14). Vraag bij een volgende test op welke plaats beeld hielp of ontbrak. Test de import met een echte, geanonimiseerde TimeEdit-export. Verbeter de tabtitels van de fases (T4) en het verouderde beeld in de video.
 
 Voor later gelden de grenzen uit [D1](brief.md). Automatische agendasynchronisatie, herinneringen, officiële registratie en reservaties vragen extra beheer en gegevens. Medische begeleiding valt buiten het project.
 

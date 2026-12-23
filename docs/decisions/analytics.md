@@ -18,7 +18,7 @@ Op 24 november kozen we Vercel Web Analytics. Het project staat aan in [Vercel](
 
 Op 19 december doorliepen we in Chrome de route van de gefilterde methodes via **Maak je weekplanning** naar de planner. Het dashboard over de laatste 24 uur toonde onder meer `/methodes`, `/planning` en `/afspraak`, met bezoeken vanaf desktop en mobiel. De telling bevat ook technische tests. We konden de drie stappen van deze specifieke sessie niet afzonderlijk toeschrijven.
 
-In een rechtstreekse test van de functie werd `/methodes?q=mindmap#proef` gereduceerd tot `/methodes`. De combinatie van fase en soort verdween ook, net als het fragment van `/planning#weekplanner`. Het geladen meetscript slaat geautomatiseerde browsers over. Er was in de automatische proef dus geen uitgaand meetverzoek om te inspecteren. [R10](../requirements.md) blijft open tot die inspectie in een gewone browser lukt.
+In een rechtstreekse test van de functie werd `/methodes?q=mindmap#proef` gereduceerd tot `/methodes`. De combinatie van fase en soort verdween ook, net als het fragment van `/planning#weekplanner`. Het geladen meetscript slaat geautomatiseerde browsers over, dus in de automatische proef vertrok geen meetverzoek. Op 23 december 2026 is het echte uitgaande verzoek wel bekeken in de ingebouwde browser van de Claude-desktopapp: voor `/methodes?q=geheimwoord&fase=examens&soort=zelf#proef` bevatte het alleen het pad `/methodes`. [R10](../requirements.md) is daarmee geslaagd.
 
 ## Why
 

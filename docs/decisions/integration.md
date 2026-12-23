@@ -18,7 +18,7 @@ Op 24 november kozen we een tekstueel adres met een optionele OpenStreetMap-kaar
 
 Op 19 december stond bij een bevestigde testafspraak eerst alleen het adres met de kaartknop. Na activering verschenen de kaart en de bronvermelding. De eerste technische controle zocht naar een kaartonderdeel dat niet meer aanwezig was. De herhaling controleerde de zichtbare bron en het kaartbeeld zelf.
 
-**Locatiefout T3.** Op 19 december wezen beide kaartlinks naar de Kouter. In de voorgestelde wijziging gebruiken ze hetzelfde punt voor [het bibliotheekgebouw](https://mapcarta.com/W323711813) (51.04905, 3.7288). De tekst wijst naar de [hoofdingang aan het Miriam Makebaplein](https://www.ugent.be/de-krook/nl/contact), bereikbaar via de Kuiperskaai. De speld geeft het gebouw aan, niet de exacte deur. R9 blijft open tot beide kaartweergaven op de live site zijn gecontroleerd op 390 en 1100 px.
+**Locatiefout T3.** Op 19 december wezen beide kaartlinks naar de Kouter. In de voorgestelde wijziging gebruiken ze hetzelfde punt voor [het bibliotheekgebouw](https://mapcarta.com/W323711813) (51.04905, 3.7288). De tekst wijst naar de [hoofdingang aan het Miriam Makebaplein](https://www.ugent.be/de-krook/nl/contact), bereikbaar via de Kuiperskaai. De speld geeft het gebouw aan, niet de exacte deur. Deze wijziging is door Anna gemerged in [#10](https://github.com/CasperBekaert/marge-team9/pull/10). Op 23 december 2026 toonde de live kaart de speld bij De Krook; R9 is geslaagd.
 
 ## Why
 
