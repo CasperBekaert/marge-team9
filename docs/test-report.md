@@ -97,7 +97,7 @@ De [eerdere technische notities](https://github.com/CasperBekaert/marge-team9/bl
 
 **Volgende test met een deelnemer.** Op 21 december 2026 lukten beide taken zonder hulp op een telefoon met Chrome (ronde 3). Nog niet door een gebruiker getest: beide taken op een computer na de wijzigingen, de lesrooster-import met een echt TimeEdit-bestand, en de vraag waar beelden zouden helpen (B2). Noteer bij een volgende test de datum, het toestel, de browser, wat er gebeurde en welke hulp nodig was.
 
-Open bij de technische controle blijven een tweede fysiek toestel, een schermlezer, een echte TimeEdit-export, afdrukken in Safari, een wijziging via het live CMS en controle van de uitgaande analyticsaanvraag in een normale browser. Het herstel van de live database is niet beproefd. Zie [D2](requirements.md) en [D7](handover.md) voor de opvolging.
+Open bij de technische controle blijven een schermlezer, een echte TimeEdit-export, afdrukken in Safari, een wijziging via het live CMS en controle van de uitgaande analyticsaanvraag in een normale browser. Het herstel van de live database is niet beproefd. Zie [D2](requirements.md) en [D7](handover.md) voor de opvolging.
 
 ### Controle van afhankelijkheden
 
