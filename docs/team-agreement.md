@@ -40,4 +40,4 @@ Ieder teamlid zet zelf zijn of haar naam en de datum van akkoord op een regel hi
 
 - Gilles: 19 december 2026
 - Casper: 19 december 2026
-- Anna:
+- Anna: 23 december 2026
